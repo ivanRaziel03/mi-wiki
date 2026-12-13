@@ -49,6 +49,15 @@ Linajes y clanes unidos por sangre, adopción o tradición, con historia y patri
 
 [[construct/index|Constructos]] · [[trait/index|Rasgos]] · [[ability/index|Habilidades]] · [[language/index|Lenguas]] · [[character/index|Personajes]] · [[location/index|Lugares]] · [[institution/index|Instituciones]] · [[object/index|Objetos]] · [[creature/index|Criaturas]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[family/raziel|Familia Raziel]] — Linaje de guardianes que custodia la Pluma de la Síntesis. Korvan adopta a Iván y le transmite su nombre, su legado y su historia.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

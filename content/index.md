@@ -51,6 +51,49 @@ Wiki local construida con [Quartz](https://quartz.jzhao.xyz/) y el esquema ofici
 
 [[ability/index|Habilidades]] · [[collective/index|Colectivos]] · [[character/index|Personajes]] · [[construct/index|Constructos]] · [[creature/index|Criaturas]] · [[event/index|Eventos]] · [[family/index|Familias]] · [[institution/index|Instituciones]] · [[language/index|Lenguas]] · [[law/index|Leyes]] · [[location/index|Lugares]] · [[map/index|Mapas]] · [[marker/index|Marcadores]] · [[narrative/index|Narrativas]] · [[object/index|Objetos]] · [[phenomenon/index|Fenómenos]] · [[pin/index|Pines]] · [[relation/index|Relaciones]] · [[species/index|Especies]] · [[title/index|Títulos]] · [[trait/index|Rasgos]] · [[zone/index|Zonas]]
 
+
+
+<!-- ingesta:start -->
+## Año Primero
+
+Novela **Soledad y tormenta: el heredero Raziel**, libro *Año Primero — El despertar, la disciplina y el linaje*, de Daniel Iván Martínez Sosa. Texto íntegro en [[capitulos/index|Capítulos]] y ficha general en [[narrative/ano-primero|Año Primero]].
+
+| Capítulo | Enlace |
+| --- | --- |
+| Prólogo · El despertar simultáneo | [[capitulos/capitulo-00-prologo\|Leer]] |
+| Capítulo I · Tres corazones | [[capitulos/capitulo-01\|Leer]] |
+| Capítulo II · La fiera en las cenizas del Páramo | [[capitulos/capitulo-02\|Leer]] |
+| Capítulo III · El precio de respirar sin miedo | [[capitulos/capitulo-03\|Leer]] |
+| Capítulo IV · El miedo a amar una vez más | [[capitulos/capitulo-04\|Leer]] |
+| Capítulo V · La masa de los hombres y el ruido de la ciudad | [[capitulos/capitulo-05\|Leer]] |
+| Capítulo VI · Los nombres de lo que construimos | [[capitulos/capitulo-06\|Leer]] |
+| Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel | [[capitulos/capitulo-07\|Leer]] |
+
+## Fichas por categoría
+
+| Categoría | Fichas |
+| --- | --- |
+| [[collective/index\|Colectivos]] | 1 |
+| [[construct/index\|Constructos]] | 1 |
+| [[species/index\|Especies]] | 2 |
+| [[event/index\|Eventos]] | 6 |
+| [[family/index\|Familias]] | 1 |
+| [[phenomenon/index\|Fenómenos]] | 3 |
+| [[ability/index\|Habilidades]] | 7 |
+| [[institution/index\|Instituciones]] | 3 |
+| [[language/index\|Lenguas]] | 1 |
+| [[law/index\|Leyes]] | 1 |
+| [[location/index\|Lugares]] | 8 |
+| [[narrative/index\|Narrativas]] | 2 |
+| [[object/index\|Objetos]] | 6 |
+| [[character/index\|Personajes]] | 9 |
+| [[trait/index\|Rasgos]] | 3 |
+| [[relation/index\|Relaciones]] | 2 |
+| [[title/index\|Títulos]] | 1 |
+| [[zone/index\|Zonas]] | 1 |
+
+<!-- ingesta:end -->
+
 ## Referencia
 
 - [[onlyworlds/index|Esquema OnlyWorlds: las 22 categorías]]

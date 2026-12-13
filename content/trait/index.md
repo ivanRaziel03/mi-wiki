@@ -56,6 +56,17 @@ Rasgos que modifican a un personaje, criatura u objeto, física o socialmente.
 
 [[trait/index|Rasgos]] · [[ability/index|Habilidades]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[trait/amnesia-de-ivan|Amnesia de Iván]] — Iván despierta sin memoria de su pasado. Solo conserva su nombre, y Umbra se lo borra cada vez que se sumerge en la sombra.
+- [[trait/dogma-de-los-lazos-como-debilidad|Dogma de los lazos como debilidad]] — Convicción de Korvan de que amar en la guerra es regalarle un cuchillo al enemigo. Se quiebra el día 360, cuando teme perder a Iván.
+- [[trait/dualidad-lux-umbra|Dualidad Lux-Umbra]] — Iván porta Lux y Umbra al mismo tiempo, algo que Korvan no ha visto en ningún otro caso. Si las cadenas se funden, el que vuelve no es él.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

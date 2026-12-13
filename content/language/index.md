@@ -45,6 +45,15 @@ Idiomas con fonología, gramática, léxico, escritura y áreas de extensión.
 
 [[construct/index|Constructos]] · [[location/index|Lugares]] · [[language/index|Lenguas]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[language/caligrafia-runica-raziel|Caligrafía rúnica Raziel]] — Escritura de los primeros maestros de la Orden Raziel, presente en las inscripciones de la torre de observación y en los manuscritos que Korvan guarda.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

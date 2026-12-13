@@ -90,6 +90,23 @@ Individuos con identidad, cuerpo, historia, motivaciones y relaciones propias.
 
 [[species/index|Especies]] · [[trait/index|Rasgos]] · [[ability/index|Habilidades]] · [[location/index|Lugares]] · [[language/index|Lenguas]] · [[object/index|Objetos]] · [[institution/index|Instituciones]] · [[family/index|Familias]] · [[character/index|Personajes]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[character/gladiador-de-las-hachas|Gladiador de las hachas]] — Segundo rival de Iván en el Coliseo. Pelea en dos tiempos con dos hachas cortas y obliga a Iván a bloquear hasta partirle la respiración.
+- [[character/gladiadora-de-los-cuchillos|Gladiadora de los cuchillos]] — Tercer rival de Iván en el Coliseo. Baja, rápida, con dos cuchillos y una cicatriz en la barbilla. Iván la inmoviliza y le tiende la mano.
+- [[character/ivan-raziel|Iván Raziel]] — Protagonista de Año Primero. Despierta en el Páramo del Olvido sin memoria, con dos cadenas de energía primordial incrustadas en las muñecas. Al final del año recibe el nombre y el legado Raziel.
+- [[character/kimura|Kimura]] — Una de las tres personas que despiertan sin memoria en el mismo instante que Iván y Razi. El prólogo solo la nombra; su historia no se narra en Año Primero.
+- [[character/korvan-raziel|Korvan Raziel]] — Veterano exiliado en el Páramo del Olvido, guardián de la Pluma de la Síntesis y maestro de Iván. Su frialdad es una disciplina y también un refugio contra el miedo a perder.
+- [[character/mercenario-gigante|Mercenario gigante]] — Primer rival de Iván en el Coliseo clandestino de Kester-Vireo. Más de dos metros, implantes metálicos y una maza pesada.
+- [[character/muchacha-del-valle|Muchacha del valle]] — Figura de cabello dorado que aparece en los sueños de Iván, con la mano tendida y un grito que no llega. El texto no la nombra.
+- [[character/mujer-de-la-sala-blanca|Mujer de la sala blanca]] — Figura de la visión de la Pluma: una mujer de bata de combate sostiene un frasco de luz violeta y dice «Sostén el latido». El texto no la nombra.
+- [[character/razi|Razi]] — Una de las tres personas que despiertan sin memoria en el mismo instante que Iván y Kimura. El prólogo solo la nombra; su historia no se narra en Año Primero.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

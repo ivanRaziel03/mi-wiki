@@ -48,6 +48,15 @@ Normas, prohibiciones, castigos y autoridades que ordenan una sociedad.
 
 [[law/index|Leyes]] · [[construct/index|Constructos]] · [[institution/index|Instituciones]] · [[location/index|Lugares]] · [[zone/index|Zonas]] · [[title/index|Títulos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[law/ley-del-coste|Ley del Coste]] — Regla absoluta del sistema de poder: no hay energía sin precio. Lux cobra en carne; Umbra cobra en mente. Nadie está exento.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

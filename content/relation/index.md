@@ -59,6 +59,16 @@ Vínculos entre elementos, con intensidad, historia y fechas de inicio y fin.
 
 [[character/index|Personajes]] · [[event/index|Eventos]] · [[object/index|Objetos]] · [[location/index|Lugares]] · [[species/index|Especies]] · [[creature/index|Criaturas]] · [[institution/index|Instituciones]] · [[trait/index|Rasgos]] · [[collective/index|Colectivos]] · [[zone/index|Zonas]] · [[ability/index|Habilidades]] · [[phenomenon/index|Fenómenos]] · [[language/index|Lenguas]] · [[family/index|Familias]] · [[title/index|Títulos]] · [[construct/index|Constructos]] · [[narrative/index|Narrativas]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[relation/ivan-y-la-muchacha-del-valle|Iván y la muchacha del valle]] — Vínculo que aparece en los sueños de Iván: una muchacha de cabello dorado, un grito que no llega y un hilo violeta que los une. Su identidad está Por confirmar.
+- [[relation/korvan-e-ivan-padre-e-hijo|Korvan e Iván: padre e hijo]] — Relación que pasa de maestro y discípulo a padre e hijo adoptivo. Korvan encuentra a Iván en el Páramo, lo entrena durante 366 días y lo adopta el día 360.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

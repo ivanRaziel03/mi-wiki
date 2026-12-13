@@ -56,6 +56,15 @@ Grupos informales —multitudes, tropas, bandas, pueblos en marcha— unidos por
 
 [[institution/index|Instituciones]] · [[object/index|Objetos]] · [[ability/index|Habilidades]] · [[construct/index|Constructos]] · [[species/index|Especies]] · [[character/index|Personajes]] · [[creature/index|Criaturas]] · [[phenomenon/index|Fenómenos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[collective/tres-despertados|Tres despertados]] — Iván, Razi y Kimura: tres personas que despiertan sin memoria en el mismo instante, con tres corazones que comienzan a latir y un filamento de luz que los conecta.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

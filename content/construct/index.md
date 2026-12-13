@@ -63,6 +63,15 @@ Creaciones y sistemas: edificios, facciones, tradiciones, tecnologías y estruct
 
 [[character/index|Personajes]] · [[institution/index|Instituciones]] · [[object/index|Objetos]] · [[location/index|Lugares]] · [[species/index|Especies]] · [[creature/index|Criaturas]] · [[trait/index|Rasgos]] · [[collective/index|Colectivos]] · [[zone/index|Zonas]] · [[ability/index|Habilidades]] · [[phenomenon/index|Fenómenos]] · [[language/index|Lenguas]] · [[family/index|Familias]] · [[relation/index|Relaciones]] · [[title/index|Títulos]] · [[construct/index|Constructos]] · [[event/index|Eventos]] · [[narrative/index|Narrativas]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[construct/doble-senda|Doble Senda]] — Camino que un ser común debe recorrer antes de acceder a las energías de la Raíz Cósmica. Iván se la saltó; el Coste no.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

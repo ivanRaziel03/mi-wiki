@@ -59,6 +59,20 @@ Sucesos con fecha, causas y consecuencias que cambian el estado del mundo.
 
 [[event/index|Eventos]] · [[character/index|Personajes]] · [[object/index|Objetos]] · [[location/index|Lugares]] · [[species/index|Especies]] · [[creature/index|Criaturas]] · [[institution/index|Instituciones]] · [[trait/index|Rasgos]] · [[collective/index|Colectivos]] · [[zone/index|Zonas]] · [[ability/index|Habilidades]] · [[phenomenon/index|Fenómenos]] · [[language/index|Lenguas]] · [[family/index|Familias]] · [[relation/index|Relaciones]] · [[title/index|Títulos]] · [[construct/index|Constructos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[event/adopcion-de-ivan-raziel|Adopción de Iván Raziel]] — Tras la prueba de la bestia, Korvan confiesa que ama a Iván como a un hijo, lo adopta y le entrega el nombre, el legado y la historia Raziel.
+- [[event/caceria-del-ciervo-de-las-cenizas|Cacería del ciervo de las cenizas]] — Primera cacería mayor de Iván. Enciende Lux y Umbra a la vez, mata al ciervo y descubre el precio de usar las dos cadenas.
+- [[event/despertar-simultaneo|Despertar simultáneo]] — Iván, Razi y Kimura despiertan sin memoria en el mismo instante. Tres corazones comienzan a latir y un filamento de luz los conecta.
+- [[event/partida-del-paramo|Partida del Páramo]] — El día 366, Iván y Korvan recogen el campamento y abandonan el Páramo del Olvido para llevar la Pluma y la causa Raziel al multiverso.
+- [[event/prueba-de-la-bestia-de-basalto|Prueba de la bestia de basalto]] — El día 360, Korvan deja a Iván solo en la hondonada frente a una bestia de tres metros. Iván casi muere y Korvan lo salva.
+- [[event/tres-combates-de-kester-vireo|Tres combates de Kester-Vireo]] — Iván pelea en el Coliseo clandestino sin usar las cadenas y vence al mercenario gigante, al gladiador de las hachas y a la gladiadora de los cuchillos.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

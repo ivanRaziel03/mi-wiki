@@ -47,6 +47,15 @@ aliases:
 
 [[phenomenon/index|Fenómenos]] · [[zone/index|Zonas]] · [[collective/index|Colectivos]] · [[title/index|Títulos]] · [[construct/index|Constructos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[zone/frontera-de-las-bestias-colosales|Frontera de las bestias colosales]] — Zona más peligrosa del Páramo del Olvido, habitada por bestias colosales. Allí se encuentra la hondonada de basalto negro.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

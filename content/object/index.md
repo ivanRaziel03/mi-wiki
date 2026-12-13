@@ -56,6 +56,20 @@ Cosas materiales: armas, reliquias, herramientas, artefactos y sus efectos.
 
 [[object/index|Objetos]] · [[construct/index|Constructos]] · [[phenomenon/index|Fenómenos]] · [[ability/index|Habilidades]] · [[location/index|Lugares]] · [[language/index|Lenguas]] · [[trait/index|Rasgos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[object/cadenas-de-lux-y-umbra|Cadenas de Lux y Umbra]] — Dos cadenas de energía primordial incrustadas en las muñecas de Iván: la dorada de Lux en la derecha y la negra de Umbra en la izquierda. No se pueden quitar.
+- [[object/cinturon-raziel|Cinturón Raziel]] — Cinturón de cuero reforzado con hebillas de bronce que perteneció al padre de Korvan. Korvan se lo entrega a Iván tras la adopción.
+- [[object/frasco-de-luz-violeta|Frasco de luz violeta]] — Frasco que sostiene la mujer de la sala blanca en la visión de la Pluma. Contiene una luz violeta; su función exacta está Por confirmar.
+- [[object/pluma-de-la-sintesis|Pluma de la Síntesis]] — Artefacto mitad blanco y mitad negro que contiene la memoria viva de la Orden Raziel. De ella salen tres hilos y tiene dos ecos.
+- [[object/tercera-escudilla|Tercera escudilla]] — Escudilla de madera que Korvan sirve cada noche frente a un asiento vacío. Es la memoria de los que dejó atrás.
+- [[object/vara-de-korvan|Vara de Korvan]] — Vara de madera que Korvan usa para remover las brasas, señalar, trazar puntos de presión y entrenar a Iván.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

@@ -61,6 +61,15 @@ Cargos y dignidades con autoridad, requisitos, símbolos y portadores.
 
 [[institution/index|Instituciones]] · [[title/index|Títulos]] · [[character/index|Personajes]] · [[object/index|Objetos]] · [[family/index|Familias]] · [[zone/index|Zonas]] · [[location/index|Lugares]] · [[construct/index|Constructos]] · [[law/index|Leyes]] · [[collective/index|Colectivos]] · [[creature/index|Criaturas]] · [[phenomenon/index|Fenómenos]] · [[species/index|Especies]] · [[language/index|Lenguas]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[title/heredero-raziel|Heredero Raziel]] — Título que Korvan concede a Iván el día 360: lleva su nombre, su legado y su historia, y hereda la causa de la Orden.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

@@ -51,6 +51,21 @@ Habilidades, poderes y técnicas que un elemento puede ejecutar, invocar o contr
 
 [[phenomenon/index|Fenómenos]] · [[trait/index|Rasgos]] · [[construct/index|Constructos]] · [[location/index|Lugares]] · [[object/index|Objetos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[ability/ancla|Ancla]] — Principio indispensable para usar Umbra sin perder el mundo: un punto de verdad fijo al que amarrarse cuando la nada se sube al cuerpo.
+- [[ability/estilo-equilibrado|Estilo Equilibrado]] — Disciplina de respiración, postura y tensión de tendones para canalizar Lux y Umbra sin que las cadenas consuman al portador.
+- [[ability/ojos-de-la-claridad|Ojos de la Claridad]] — Técnica de percepción que muestra lo que es: las líneas de plata que traza un cuerpo antes de golpear. Funciona con los ojos vendados y alcanza unos tres metros.
+- [[ability/ojos-del-caos|Ojos del Caos]] — Técnica de percepción que muestra lo que quiere ser: el temblor de calor que marca la intención antes de que el cuerpo se mueva.
+- [[ability/palma-del-vacio|Palma del Vacío]] — Técnica de Umbra que retira el cuerpo en lugar de oponerlo: la carne se vuelve humo gris y el golpe la atraviesa. Sin ancla, el vacío se sube al cuerpo.
+- [[ability/pliegue-de-la-raiz-cosmica|Pliegue de la Raíz Cósmica]] — Viaje mediante un pliegue en la Raíz Cósmica: Korvan une Lux y Umbra en un patrón espiral que dobla el espacio.
+- [[ability/puno-primordial|Puño Primordial]] — Golpe de Lux que concentra la fuerza hacia adentro y perfora la materia con un hueco de bordes lisos. Sin ancla, revienta el brazo del que lo lanza.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

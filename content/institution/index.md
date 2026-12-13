@@ -52,6 +52,17 @@ Organizaciones formales con doctrina, jerarquía, alianzas y poder de actuación
 
 [[institution/index|Instituciones]] · [[zone/index|Zonas]] · [[object/index|Objetos]] · [[creature/index|Criaturas]] · [[construct/index|Constructos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[institution/consejo-comercial|Consejo Comercial]] — Oligarquía que domina los niveles altos de Kester-Vireo. Sus guardias tratan a los mineros como herramientas prescindibles.
+- [[institution/modeladores|Modeladores]] — Secta convertida en imperio que impone una doctrina de orden absoluto: la guerra como ingeniería, la vida como recurso y el multiverso como una estructura que debe congelarse.
+- [[institution/orden-raziel|Orden Raziel]] — Linaje de guardianes que custodia la Pluma de la Síntesis y protege la capacidad de los seres libres para elegir su propio destino. Actúa en las sombras y no busca gobernar.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

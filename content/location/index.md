@@ -94,6 +94,22 @@ Regiones, ciudades, edificios y espacios con forma, función, gobierno y econom�
 
 [[location/index|Lugares]] · [[object/index|Objetos]] · [[collective/index|Colectivos]] · [[institution/index|Instituciones]] · [[title/index|Títulos]] · [[zone/index|Zonas]] · [[character/index|Personajes]] · [[construct/index|Constructos]] · [[species/index|Especies]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[location/campamento-del-paramo|Campamento del Páramo]] — Asentamiento improvisado de Korvan en el Páramo: choza de madera y basalto, fogata, piedra plana y un asiento vacío frente a la tercera escudilla.
+- [[location/coliseo-clandestino-de-kester-vireo|Coliseo clandestino de Kester-Vireo]] — Fosa de combate delimitada por barrotes de hierro, rodeada de gradas y apostadores. Iván vence allí tres combates sin usar las cadenas.
+- [[location/hondonada-de-basalto-negro|Hondonada de basalto negro]] — Fosa de arena negra en la frontera más peligrosa del Páramo, habitada por bestias colosales. Escenario de la prueba del día 360.
+- [[location/kester-vireo|Kester-Vireo]] — Metrópoli flotante de comercio, neón y apuestas. Iván la visita en el noveno mes y pelea en su Coliseo clandestino.
+- [[location/paramo-del-olvido|Páramo del Olvido]] — Desierto de ceniza y basalto donde Iván despierta sin memoria y Korvan vive exiliado. Su nombre lo dice todo: borra la memoria de los muertos y los perdidos.
+- [[location/templo-de-basalto-del-paramo|Templo de basalto del Páramo]] — Templo semienterrado en la ceniza, con columnas y un altar de piedra vacío. Allí el padre de Korvan le entregó la Pluma cuando tenía la edad de Iván.
+- [[location/torre-de-observacion-raziel|Torre de observación Raziel]] — Ruina de una antigua torre de vigilancia de la Orden Raziel, con inscripciones rúnicas. Tenía más de cuatrocientos años cuando Iván la encontró.
+- [[location/valle-de-ceniza|Valle de ceniza]] — Paisaje onírico de cielo violeta, montañas de basalto flotantes y un río de luz líquida. Iván lo ve en sueños; su existencia real está Por confirmar.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

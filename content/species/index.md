@@ -59,6 +59,16 @@ Linajes biológicos o mágicos con rasgos, adaptaciones y conducta compartidos.
 
 [[species/index|Especies]] · [[construct/index|Constructos]] · [[ability/index|Habilidades]] · [[trait/index|Rasgos]] · [[location/index|Lugares]] · [[zone/index|Zonas]] · [[phenomenon/index|Fenómenos]]
 
+
+
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[species/bestia-de-basalto|Bestia de basalto]] — Criatura de tres metros cubierta de placas óseas, con mandíbulas capaces de triturar acero. Habita la hondonada de basalto negro.
+- [[species/ciervo-de-las-cenizas|Ciervo de las cenizas]] — Bestia de cuatro cuernos, del tamaño de un perro grande, que se mueve entre las grietas del Páramo. Primera presa mayor de Iván.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

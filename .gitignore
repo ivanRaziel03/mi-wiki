@@ -11,3 +11,7 @@ replit.nix
 .quartz/
 quartz/cli/tui/dist/
 .turbo/
+
+# Ingesta narrativa (local, no se publica)
+inbox
+inbox_procesados/
