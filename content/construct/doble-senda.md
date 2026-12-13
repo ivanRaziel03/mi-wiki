@@ -53,8 +53,8 @@ La Doble Senda es el camino que un ser común debe recorrer antes de acceder a l
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
 
 ## Véase también
 

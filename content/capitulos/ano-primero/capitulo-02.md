@@ -1,6 +1,8 @@
 ---
 title: "Capítulo II · La fiera en las cenizas del Páramo (días 1 a 14)"
 numero: 2
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -89,7 +91,7 @@ Iván bajó la vista hacia el suelo gris, recordando el terror ahogado de cuando
 —Eso lo veremos mañana al amanecer —concluyó Korvan, volviendo a acomodar la manta sobre el tronco—. Por ahora, cierra los ojos y deja que tu cuerpo repare los vasos sanguíneos que rompiste hoy.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[character/ivan-raziel|Iván Raziel]] — Personajes
 - [[character/korvan-raziel|Korvan Raziel]] — Personajes

@@ -37,6 +37,12 @@ Anclajes que enlazan cualquier elemento del mundo con un punto del mapa.
 
 [[map/index|Mapas]]
 
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - trait
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "trait"
 name: "Dualidad Lux-Umbra"
 supertype: "Rasgo"
@@ -18,7 +20,6 @@ significance: "Central: es la razón por la que Korvan lo entrena y por la que l
 anti_trait: ""
 empowered_abilities: ["Estilo Equilibrado", "Puño Primordial", "Palma del Vacío"]
 ---
-
 # Dualidad Lux-Umbra
 
 ## Qué es
@@ -41,6 +42,15 @@ No es un don: es una condena con dos bocas. La luz le come el brazo; la sombra l
 - En la fosa del claro, las cadenas se mueven solas y casi se funden (cap. V).
 - En la prueba de la bestia, el nombre se le llena de ceniza (cap. VII).
 
+## En El Arco de Korvan
+
+- La analista [[character/quill|Quill]] detecta en Iván una firma dual sin otro caso en el archivo (sec. 04).
+- La [[event/ruptura-de-ivan|ruptura]] muestra el estado extremo: las cadenas se funden y los Ojos quedan abiertos sin nadie que los cierre (sec. 09).
+- Korvan también porta Lux y Umbra desde hace cuarenta años y las enciende juntas sin esfuerzo (sec. 05).
+
+> [!note] Matiz
+> El texto no aclara si la dualidad de Korvan es la misma condición que la de Iván o solo un dominio aprendido. Queda **Por confirmar**.
+
 ## Relaciones
 
 - [[character/ivan-raziel|Iván Raziel]] — portador.
@@ -51,10 +61,13 @@ No es un don: es una condena con dos bocas. La luz le come el brazo; la sombra l
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-04|El Arco de Korvan · Sección 04]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

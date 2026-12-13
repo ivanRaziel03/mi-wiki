@@ -25,7 +25,7 @@ customs: "La Pluma se entrega en el altar, de padre a hijo."
 
 # Templo de basalto del Páramo
 
-## Quién es
+## Qué es
 
 El templo de basalto está semienterrado en la ceniza, en el centro del [[location/paramo-del-olvido|Páramo]]. Sus columnas conservan la imponencia de las viejas épocas de la [[institution/orden-raziel|Orden Raziel]]. En el centro hay un altar de piedra vacío.
 
@@ -47,7 +47,7 @@ El templo de basalto está semienterrado en la ceniza, en el centro del [[locati
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
 
 ## Véase también
 

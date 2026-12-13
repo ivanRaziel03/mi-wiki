@@ -25,7 +25,7 @@ customs: "El maestro espera arriba y cuenta los minutos; el alumno baja solo."
 
 # Hondonada de basalto negro
 
-## Quién es
+## Qué es
 
 La hondonada de basalto negro está en la frontera más peligrosa del [[location/paramo-del-olvido|Páramo]], la zona habitada por las bestias colosales. El viento levanta polvo oscuro; abajo, la arena es negra y fina y el aire huele a hierro viejo. De una gruta del fondo emerge la [[species/bestia-de-basalto|bestia de basalto]].
 
@@ -46,7 +46,7 @@ Es el escenario de la [[event/prueba-de-la-bestia-de-basalto|prueba del día 360
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

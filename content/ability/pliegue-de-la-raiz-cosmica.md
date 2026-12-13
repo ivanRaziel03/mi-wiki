@@ -53,7 +53,7 @@ Korvan une la energía de [[phenomenon/lux|Lux]] y [[phenomenon/umbra|Umbra]] en
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
 
 ## Véase también
 

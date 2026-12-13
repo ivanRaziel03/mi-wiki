@@ -70,7 +70,7 @@ Después cae de rodillas, abraza a Iván y le suplica a la Raíz Cósmica que no
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

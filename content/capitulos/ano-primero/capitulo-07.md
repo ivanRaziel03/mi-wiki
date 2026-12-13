@@ -1,6 +1,8 @@
 ---
 title: "Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel (días 331 a 366)"
 numero: 7
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -181,7 +183,7 @@ A su lado, Korvan caminaba con paso firme y la Pluma de la Síntesis brillando c
 Y juntos, hombro con hombro, padre e hijo se adentraron en las rutas de la Raíz Cósmica para llevar la luz de la esperanza y la justicia a cada rincón del multiverso.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[ability/ancla|Ancla]] — Habilidades
 - [[ability/estilo-equilibrado|Estilo Equilibrado]] — Habilidades

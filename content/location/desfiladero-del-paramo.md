@@ -53,10 +53,10 @@ Sus paredes sirven de aula: allí Korvan enseña la pulsación instantánea y la
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

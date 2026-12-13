@@ -50,7 +50,7 @@ Le abre a Iván el antebrazo en la primera pasada y la manga en la segunda. La t
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
 
 ## Véase también
 

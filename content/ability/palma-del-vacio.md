@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Palma del Vacío"
 supertype: "Técnica"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: []
 systems: []
 ---
-
 # Palma del Vacío
 
 ## Qué es
@@ -54,6 +54,12 @@ Korvan le sostiene la nuca y le explica que la nada necesita un punto donde amar
 - Iván la usa contra la [[species/bestia-de-basalto|bestia de basalto]] para dejar pasar la mandíbula (cap. VII).
 - El ancla de la piedra blanca falla cuando la pata de la bestia la tapa; Iván usa su nombre como ancla de emergencia (cap. VII).
 
+## En El Arco de Korvan
+
+- Iván la extiende al torso entero: su cuerpo se vuelve una niebla negra (sec. 09).
+- Korvan la usa para dejar pasar la onda de los cañones sónicos (sec. 09).
+- Sin ancla, la técnica marea y hace vomitar a Iván (sec. 05).
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -64,8 +70,10 @@ Korvan le sostiene la nuca y le explica que la nada necesita un punto donde amar
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - law
   - ano-primero
+  - arco-de-korvan
 type: "law"
 name: "Ley del Coste"
 supertype: "Ley"
@@ -21,7 +22,6 @@ prohibitions: ["Canalizar sin acondicionamiento", "Forzar las cadenas sin ancla"
 adjudicators: []
 enforcers: ["La propia Raíz Cósmica"]
 ---
-
 # Ley del Coste
 
 ## Qué es
@@ -44,6 +44,12 @@ La Ley del Coste es la regla dura del sistema de poder: no hay energía sin prec
 - Iván aprende a repartir el coste con el [[ability/estilo-equilibrado|Estilo Equilibrado]] (cap. III-V).
 - La prueba de la bestia casi lo supera: dos costillas fracturadas y las cadenas a punto de fundirse (cap. VII).
 
+## En El Arco de Korvan
+
+- Se enuncia como «La Raíz no regala lo que uno no puede sostener» (sec. 05).
+- Iván la experimenta al usar el Puño Primordial: el calambre le recuerda que la fuerza tiene precio (sec. 05).
+- La ruptura es su forma extrema: el poder que no se puede sostener cobra el cuerpo entero (sec. 09).
+
 ## Relaciones
 
 - [[phenomenon/lux|Lux]] — cobra en carne.
@@ -54,11 +60,13 @@ La Ley del Coste es la regla dura del sistema de poder: no hay energía sin prec
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

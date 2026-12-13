@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - title
   - ano-primero
+  - arco-de-korvan
 type: "title"
 name: "Heredero Raziel"
 supertype: "Título"
@@ -34,7 +35,6 @@ phenomena: []
 species: []
 languages: []
 ---
-
 # Heredero Raziel
 
 ## Qué es
@@ -56,6 +56,11 @@ El Heredero Raziel es el título que [[character/korvan-raziel|Korvan]] concede 
 - Le entrega el [[object/cinturon-raziel|Cinturón Raziel]] como insignia (cap. VII).
 - Iván parte del Páramo con el título y la Pluma (cap. VII).
 
+## En El Arco de Korvan
+
+- Iván es llamado «Iván Raziel» y «hijo», pero no hay ceremonia de investidura (sec. 02-10).
+- La herencia se consuma en la muerte de Korvan: la Pluma pasa a Iván sin ceremonia (sec. 10).
+
 ## Relaciones
 
 - [[character/ivan-raziel|Iván Raziel]] — portador.
@@ -67,7 +72,9 @@ El Heredero Raziel es el título que [[character/korvan-raziel|Korvan]] concede 
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-02|El Arco de Korvan · Sección 02]]
+- [[capitulos/arco-de-korvan/capitulo-10|El Arco de Korvan · Sección 10]]
 
 ## Véase también
 

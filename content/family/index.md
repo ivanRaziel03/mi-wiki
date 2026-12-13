@@ -49,10 +49,6 @@ Linajes y clanes unidos por sangre, adopción o tradición, con historia y patri
 
 [[construct/index|Constructos]] · [[trait/index|Rasgos]] · [[ability/index|Habilidades]] · [[language/index|Lenguas]] · [[character/index|Personajes]] · [[location/index|Lugares]] · [[institution/index|Instituciones]] · [[object/index|Objetos]] · [[creature/index|Criaturas]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

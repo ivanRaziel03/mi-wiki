@@ -59,10 +59,6 @@ Linajes biológicos o mágicos con rasgos, adaptaciones y conducta compartidos.
 
 [[species/index|Especies]] · [[construct/index|Constructos]] · [[ability/index|Habilidades]] · [[trait/index|Rasgos]] · [[location/index|Lugares]] · [[zone/index|Zonas]] · [[phenomenon/index|Fenómenos]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

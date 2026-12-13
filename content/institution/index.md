@@ -52,16 +52,14 @@ Organizaciones formales con doctrina, jerarquía, alianzas y poder de actuación
 
 [[institution/index|Instituciones]] · [[zone/index|Zonas]] · [[object/index|Objetos]] · [[creature/index|Criaturas]] · [[construct/index|Constructos]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
 - [[institution/consejo-comercial|Consejo Comercial]] — Oligarquía que domina los niveles altos de Kester-Vireo. Sus guardias tratan a los mineros como herramientas prescindibles.
-- [[institution/modeladores|Modeladores]] — Secta convertida en imperio que impone una doctrina de orden absoluto: la guerra como ingeniería, la vida como recurso y el multiverso como una estructura que debe congelarse.
+- [[institution/imperio-del-auditor|Imperio del Auditor]] — Estructura de mando que aprueba las operaciones de Praetoria-I mediante un Auditor que firma con una tasa de éxito esperada. No se declara su relación con los Modeladores.
+- [[institution/modeladores|Modeladores]] — Secta convertida en imperio que vende una falsa doctrina de orden absoluto y convierte el sufrimiento ajeno en mercancía.
 - [[institution/orden-raziel|Orden Raziel]] — Linaje de guardianes que custodia la Pluma de la Síntesis y protege la capacidad de los seres libres para elegir su propio destino. Actúa en las sombras y no busca gobernar.
+- [[institution/tercera-falange|Tercera Falange]] — Unidad militar de Praetoria-I. Dos mil hombres en la cresta este de Vael, con anclas de gravedad y la consigna «Hasta el cierre». Su teniente Tarn cierra la operación.
 
 <!-- fichas:end -->
 

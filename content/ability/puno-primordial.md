@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Puño Primordial"
 supertype: "Técnica"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: []
 systems: []
 ---
-
 # Puño Primordial
 
 ## Qué es
@@ -54,6 +54,12 @@ El golpe no sale del cuerpo: entra. La mano solo es la puerta; el puño está en
 - Iván lo usa contra la [[species/bestia-de-basalto|bestia de basalto]] (cap. VII).
 - Korvan lo usa para destruir a la bestia y salvar a Iván (cap. VII).
 
+## En El Arco de Korvan
+
+- Korvan lo enseña en [[location/los-organos|los Órganos]]: «Toda la fuerza hacia adentro» (sec. 05).
+- Perfora una columna de basalto con un agujero del ancho de un cuenco y bordes lisos (sec. 05).
+- Mata a [[character/dren|Dren]] y a [[character/vesh|Vesh]] (sec. 07-08).
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -64,8 +70,10 @@ El golpe no sale del cuerpo: entra. La mano solo es la puerta; el puño está en
 
 ## Apariciones
 
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/arco-de-korvan/capitulo-07|El Arco de Korvan · Sección 07]]
 
 ## Véase también
 

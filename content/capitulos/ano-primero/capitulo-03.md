@@ -1,6 +1,8 @@
 ---
 title: "Capítulo III · El precio de respirar sin miedo (días 15 a 60)"
 numero: 3
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -141,7 +143,7 @@ Iván sopló sobre la taza de barro, sintiendo el vapor reconfortar su rostro:
 Iván apretó el cuenco entre sus manos, aprendiendo a encontrar calor en su propia respiración profunda en lugar de depender de la llama dorada de su muñeca.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[ability/estilo-equilibrado|Estilo Equilibrado]] — Habilidades
 - [[character/ivan-raziel|Iván Raziel]] — Personajes

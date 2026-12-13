@@ -1,6 +1,8 @@
 ---
 title: "Capítulo I · Tres corazones"
 numero: 1
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -27,7 +29,7 @@ La mano derecha brilló un instante con un impulso de Lux. Iván cayó sobre el 
 Al anochecer, Iván se dejó caer de espaldas sobre la arena y cerró los ojos.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[character/ivan-raziel|Iván Raziel]] — Personajes
 - [[construct/doble-senda|Doble Senda]] — Constructos

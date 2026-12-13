@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - phenomenon
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "phenomenon"
 name: "Raíz Cósmica"
 supertype: "Cosmología"
@@ -20,7 +22,6 @@ triggers: ["Canalización", "Pliegue espacial"]
 wielders: ["Iván Raziel", "Korvan Raziel"]
 environments: ["Multiverso"]
 ---
-
 # Raíz Cósmica
 
 ## Qué es
@@ -42,6 +43,17 @@ Sus torrentes cruzan el sistema nervioso de los portadores. Por eso la [[law/ley
 - Korvan usa un pliegue para viajar a Kester-Vireo (cap. V).
 - La Pluma y las cadenas canalizan su energía (cap. VI).
 
+## En El Arco de Korvan
+
+- Es el medio del [[event/sueno-compartido|sueño compartido]]: un pulso que pliega la distancia entre almas (sec. 01).
+- Al morir Korvan, «su Raíz Cósmica regresó al flujo del multiverso» (sec. 10).
+- Las capacidades despiertan cuando el portador puede sostenerlas (sec. 04).
+
+## En Korvan y Errant
+
+- [[character/errant|Errant]] extrae fragmentos de su propia Raíz para forjar sus cuchillas (cap. 41).
+- El núcleo de [[location/nhal-kor|Nhal-Kor]] es un nodo de la Raíz del planeta (cap. 41).
+
 ## Relaciones
 
 - [[phenomenon/lux|Lux]] — polo del orden.
@@ -52,11 +64,15 @@ Sus torrentes cruzan el sistema nervioso de los portadores. Por eso la [[law/ley
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-04|El Arco de Korvan · Sección 04]]
+- [[capitulos/arco-de-korvan/capitulo-10|El Arco de Korvan · Sección 10]]
+- [[capitulos/korvan-y-errant/capitulo-41|Korvan y Errant · Capítulo 41]]
 
 ## Véase también
 

@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - object
   - ano-primero
+  - arco-de-korvan
 type: "object"
 name: "Pluma de la Síntesis"
 supertype: "Artefacto"
@@ -24,7 +25,6 @@ location: "Páramo del Olvido"
 language: ""
 affinities: ["Lux", "Umbra", "Raíz Cósmica"]
 ---
-
 # Pluma de la Síntesis
 
 ## Qué es
@@ -56,6 +56,15 @@ En una de las páginas que el padre de Korvan no le dejó leer hasta que tuvo la
 - La visión de los tres hilos conecta a Iván, la muchacha y la mujer de la sala blanca (cap. VI).
 - Korvan la lleva al pecho el día 366 (cap. VII).
 
+## En El Arco de Korvan
+
+- Korvan la lleva tibia sobre el pecho mientras duerme (sec. 01).
+- Al morir Korvan, se separa de él y flota: «mitad blanca. Mitad negra. El equilibrio perfecto» (sec. 10).
+- Iván la atrapa al vuelo y la Pluma responde con un pulso breve y suave (sec. 10).
+
+> [!note] Fuente
+> *El Arco de Korvan* no menciona los tres hilos, los ecos ni la página profética que documenta *Año Primero*. Se registran como datos de la otra obra, no como contradicción.
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — guardián actual.
@@ -68,9 +77,11 @@ En una de las páginas que el padre de Korvan no le dejó leer hasta que tuvo la
 
 ## Apariciones
 
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-10|El Arco de Korvan · Sección 10]]
 
 ## Véase también
 

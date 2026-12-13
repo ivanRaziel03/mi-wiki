@@ -57,7 +57,7 @@ Su historia se desarrolla fuera de este libro. En el texto de *Año Primero* no 
 
 ## Apariciones
 
-- [[capitulos/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
+- [[capitulos/ano-primero/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
 
 ## Véase también
 

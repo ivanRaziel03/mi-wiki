@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Estilo Equilibrado"
 supertype: "Disciplina"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: ["Vara de Korvan"]
 systems: []
 ---
-
 # Estilo Equilibrado
 
 ## Qué es
@@ -53,6 +53,11 @@ Korvan tardó diez años en dominar la quietud marcial. A Iván le da tresciento
 - Lo combina con la pulsación instantánea de Lux y Umbra (cap. V).
 - Al día 300, Korvan le enseña la parte que faltaba: las dos cadenas a la vez (cap. V).
 
+## En El Arco de Korvan
+
+- Korvan lo usa para absorber el desborde de Iván: abre su propio cauce y lo disipa en sangre, huesos y médula (sec. 09).
+- Es la técnica que permite contener una [[event/ruptura-de-ivan|ruptura]] sin matar al portador (sec. 09).
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -64,11 +69,12 @@ Korvan tardó diez años en dominar la quietud marcial. A Iván le da tresciento
 
 ## Apariciones
 
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

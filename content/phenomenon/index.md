@@ -47,13 +47,10 @@ Fuerzas, climas, magias y procesos naturales o sobrenaturales.
 
 [[object/index|Objetos]] · [[ability/index|Habilidades]] · [[phenomenon/index|Fenómenos]] · [[construct/index|Constructos]] · [[character/index|Personajes]] · [[location/index|Lugares]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
+- [[phenomenon/esencias-elementales|Esencias elementales]] — Las seis esencias que Razi unificó en su pecho: el fuego de la Salamandra, el viento del Grifo, el agua del Leviatán, la piedra del Coloso, la luz del Fénix y la sombra de la Sierpe.
 - [[phenomenon/lux|Lux]] — Corriente primordial de la Raíz Cósmica, polo del orden. Sostiene la forma y se manifiesta en el cuerpo como una cadena dorada. Su precio se paga en carne.
 - [[phenomenon/raiz-cosmica|Raíz Cósmica]] — Fuerza que conecta todo el multiverso y red primordial de la que nacen Lux y Umbra. Sus pliegues permiten viajar entre mundos.
 - [[phenomenon/umbra|Umbra]] — Corriente primordial de la Raíz Cósmica, polo del caos. Disuelve la forma y se manifiesta como una cadena negra que se traga la luz. Su precio se paga en mente.

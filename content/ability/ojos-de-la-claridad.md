@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Ojos de la Claridad"
 supertype: "Técnica"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: []
 systems: []
 ---
-
 # Ojos de la Claridad
 
 ## Qué es
@@ -46,6 +46,15 @@ Los Ojos de la Claridad son una técnica de percepción que muestra **lo que es*
 - Iván la usa contra la [[species/bestia-de-basalto|bestia de basalto]]: ve las dos rectas de los cuernos converger en su pecho (cap. VII).
 - Al octavo segundo, los Ojos le queman las sienes y debe soltarlos (cap. VII).
 
+## En El Arco de Korvan
+
+- Desde una loma, Iván cuenta cinco mil líneas enemigas con los Ojos (sec. 06).
+- Su uso sostenido se limita a unos cuatro segundos al principio y ocho al final (sec. 06-08).
+- Permite leer la cuadrícula de catorce tiempos de Dren y anticipar el cierre (sec. 07).
+
+> [!note] Alcance
+> El alcance mostrado en esta obra es mucho mayor que los «tres metros» que documenta *Año Primero*. Se registran ambos datos por fuente.
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -56,8 +65,10 @@ Los Ojos de la Claridad son una técnica de percepción que muestra **lo que es*
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-06|El Arco de Korvan · Sección 06]]
+- [[capitulos/arco-de-korvan/capitulo-07|El Arco de Korvan · Sección 07]]
 
 ## Véase también
 

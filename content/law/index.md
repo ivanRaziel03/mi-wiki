@@ -48,10 +48,6 @@ Normas, prohibiciones, castigos y autoridades que ordenan una sociedad.
 
 [[law/index|Leyes]] · [[construct/index|Constructos]] · [[institution/index|Instituciones]] · [[location/index|Lugares]] · [[zone/index|Zonas]] · [[title/index|Títulos]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

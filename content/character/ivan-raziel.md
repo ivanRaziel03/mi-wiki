@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - character
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "character"
 name: "Iván Raziel"
 supertype: "Protagonist"
@@ -29,7 +31,6 @@ family: ["Familia Raziel"]
 friends: ["Korvan Raziel", "Razi", "Kimura"]
 rivals: []
 ---
-
 # Iván Raziel
 
 ## Quién es
@@ -49,6 +50,22 @@ A diferencia de un ser común, Iván no recorrió la [[construct/doble-senda|Dob
 - Supera la [[event/prueba-de-la-bestia-de-basalto|prueba de la bestia de basalto]] el día 360 (cap. VII).
 - Es adoptado por Korvan y recibe el nombre [[title/heredero-raziel|Heredero Raziel]] (cap. VII).
 - El día 366 abandona el Páramo junto a su padre (cap. VII).
+
+## En El Arco de Korvan
+
+- Tiene catorce años y medio al comenzar la obra (sec. 01).
+- Pide un combate real y rasga la camisa de Korvan para ganar la apuesta (sec. 03).
+- Compra especias con Korvan, conoce a [[character/orla|Orla]] y recibe un [[object/amuleto-de-hueso|amuleto de hueso]] de [[character/teo|Teo]] (sec. 03).
+- Detecta y destruye cuatro [[object/sondas-vanguard-4|sondas Vanguard-4]] (sec. 03).
+- Aprende el Puño Primordial, la Palma del Vacío y los Ojos; su límite con las dos cadenas es de once segundos (sec. 05).
+- Vence a [[character/vesh|Vesh]] y, tras la puñalada a Orla, rompe sus cadenas y mata a [[character/hask|Hask]] y a mil quinientos contratados (sec. 08-09).
+- Recibe la Pluma de la Síntesis al morir Korvan (sec. 10).
+
+## En Korvan y Errant
+
+- Aparece junto a Korvan en la cresta del [[location/desierto-de-sombras|Desierto de Sombras]] (cap. 40).
+- Lleva las dos cadenas visibles, una dorada y una negra, como extensiones de su cuerpo (cap. 40).
+- Su papel en la emboscada queda abierto al final del fragmento: **Por confirmar**.
 
 ## Carácter
 
@@ -77,13 +94,19 @@ Iván no es un elegido sereno: empieza con hambre y pánico, y su arco es aprend
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-03|El Arco de Korvan · Sección 03]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/arco-de-korvan/capitulo-08|El Arco de Korvan · Sección 08]]
+- [[capitulos/arco-de-korvan/capitulo-10|El Arco de Korvan · Sección 10]]
+- [[capitulos/korvan-y-errant/capitulo-40|Korvan y Errant · Capítulo 40]]
 
 ## Véase también
 

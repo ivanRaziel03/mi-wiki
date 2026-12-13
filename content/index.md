@@ -56,42 +56,78 @@ Wiki local construida con [Quartz](https://quartz.jzhao.xyz/) y el esquema ofici
 
 
 <!-- ingesta:start -->
-## Año Primero
+## Obras
 
-Novela **Soledad y tormenta: el heredero Raziel**, libro *Año Primero — El despertar, la disciplina y el linaje*, de Daniel Iván Martínez Sosa. Texto íntegro en [[capitulos/index|Capítulos]] y ficha general en [[narrative/ano-primero|Año Primero]].
+La wiki reúne tres fuentes de **Luces del Destino**. Cada obra conserva su numeración, su índice y sus fichas: los hechos no se mezclan y cada elemento indica de qué texto procede.
 
-| Capítulo | Enlace |
-| --- | --- |
-| Prólogo · El despertar simultáneo | [[capitulos/capitulo-00-prologo\|Leer]] |
-| Capítulo I · Tres corazones | [[capitulos/capitulo-01\|Leer]] |
-| Capítulo II · La fiera en las cenizas del Páramo | [[capitulos/capitulo-02\|Leer]] |
-| Capítulo III · El precio de respirar sin miedo | [[capitulos/capitulo-03\|Leer]] |
-| Capítulo IV · El miedo a amar una vez más | [[capitulos/capitulo-04\|Leer]] |
-| Capítulo V · La masa de los hombres y el ruido de la ciudad | [[capitulos/capitulo-05\|Leer]] |
-| Capítulo VI · Los nombres de lo que construimos | [[capitulos/capitulo-06\|Leer]] |
-| Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel | [[capitulos/capitulo-07\|Leer]] |
+| Obra | Naturaleza | Palabras | Ficha |
+| --- | --- | --- | --- |
+| *Año Primero* | Novela · libro primero | 16.668 | [[narrative/ano-primero\|Ficha]] |
+| *El Arco de Korvan* | Novela independiente | 23.084 | [[narrative/el-arco-de-korvan\|Ficha]] |
+| *Korvan y Errant* | Fragmento (cap. 39–41) | 11.181 | [[narrative/korvan-y-errant\|Ficha]] |
+
+Recuento: tokens con letras o cifras del texto íntegro de cada obra.
+
+### Año Primero
+
+| # | Sección | Enlace |
+| --- | --- | --- |
+| Prólogo | El despertar simultáneo | [[capitulos/ano-primero/capitulo-00-prologo\|Leer]] |
+| I | Tres corazones | [[capitulos/ano-primero/capitulo-01\|Leer]] |
+| II | La fiera en las cenizas del Páramo | [[capitulos/ano-primero/capitulo-02\|Leer]] |
+| III | El precio de respirar sin miedo | [[capitulos/ano-primero/capitulo-03\|Leer]] |
+| IV | El miedo a amar una vez más | [[capitulos/ano-primero/capitulo-04\|Leer]] |
+| V | La masa de los hombres y el ruido de la ciudad | [[capitulos/ano-primero/capitulo-05\|Leer]] |
+| VI | Los nombres de lo que construimos | [[capitulos/ano-primero/capitulo-06\|Leer]] |
+| VII | El nuevo miedo de Korvan y el heredero Raziel | [[capitulos/ano-primero/capitulo-07\|Leer]] |
+
+### El Arco de Korvan
+
+| # | Sección | Enlace |
+| --- | --- | --- |
+| 01 | El sueño compartido | [[capitulos/arco-de-korvan/capitulo-01\|Leer]] |
+| 02 | Los días tranquilos | [[capitulos/arco-de-korvan/capitulo-02\|Leer]] |
+| 03 | El combate y las sondas | [[capitulos/arco-de-korvan/capitulo-03\|Leer]] |
+| 04 | La emboscada y el descubrimiento | [[capitulos/arco-de-korvan/capitulo-04\|Leer]] |
+| 05 | El sistema de poder | [[capitulos/arco-de-korvan/capitulo-05\|Leer]] |
+| 06 | La emboscada | [[capitulos/arco-de-korvan/capitulo-06\|Leer]] |
+| 07 | Korvan contra Dren | [[capitulos/arco-de-korvan/capitulo-07\|Leer]] |
+| 08 | Iván contra Vesh | [[capitulos/arco-de-korvan/capitulo-08\|Leer]] |
+| 09 | La ruptura | [[capitulos/arco-de-korvan/capitulo-09\|Leer]] |
+| 10 | El despertar | [[capitulos/arco-de-korvan/capitulo-10\|Leer]] |
+
+### Korvan y Errant (fragmento)
+
+| # | Sección | Enlace |
+| --- | --- | --- |
+| 39 | La ecuación de Dren | [[capitulos/korvan-y-errant/capitulo-39\|Leer]] |
+| 40 | El peso de Vesh | [[capitulos/korvan-y-errant/capitulo-40\|Leer]] |
+| 41 | La purificación de Namar-Kor | [[capitulos/korvan-y-errant/capitulo-41\|Leer]] |
 
 ## Fichas por categoría
 
+**129 fichas** en total, cada una con su fuente.
+
 | Categoría | Fichas |
 | --- | --- |
-| [[collective/index\|Colectivos]] | 1 |
-| [[construct/index\|Constructos]] | 1 |
-| [[species/index\|Especies]] | 2 |
-| [[event/index\|Eventos]] | 6 |
-| [[family/index\|Familias]] | 1 |
+| [[location/index\|Lugares]] | 24 |
+| [[character/index\|Personajes]] | 23 |
+| [[object/index\|Objetos]] | 17 |
+| [[event/index\|Eventos]] | 15 |
+| [[ability/index\|Habilidades]] | 12 |
+| [[institution/index\|Instituciones]] | 5 |
+| [[title/index\|Títulos]] | 5 |
+| [[creature/index\|Criaturas]] | 4 |
+| [[narrative/index\|Narrativas]] | 4 |
+| [[relation/index\|Relaciones]] | 4 |
+| [[collective/index\|Colectivos]] | 3 |
 | [[phenomenon/index\|Fenómenos]] | 3 |
-| [[ability/index\|Habilidades]] | 7 |
-| [[institution/index\|Instituciones]] | 3 |
+| [[trait/index\|Rasgos]] | 3 |
+| [[species/index\|Especies]] | 2 |
+| [[construct/index\|Constructos]] | 1 |
+| [[family/index\|Familias]] | 1 |
 | [[language/index\|Lenguas]] | 1 |
 | [[law/index\|Leyes]] | 1 |
-| [[location/index\|Lugares]] | 12 |
-| [[narrative/index\|Narrativas]] | 2 |
-| [[object/index\|Objetos]] | 7 |
-| [[character/index\|Personajes]] | 9 |
-| [[trait/index\|Rasgos]] | 3 |
-| [[relation/index\|Relaciones]] | 2 |
-| [[title/index\|Títulos]] | 2 |
 | [[zone/index\|Zonas]] | 1 |
 
 <!-- ingesta:end -->

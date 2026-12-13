@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - phenomenon
   - ano-primero
+  - arco-de-korvan
 type: "phenomenon"
 name: "Lux"
 supertype: "Energía primordial"
@@ -20,7 +21,6 @@ triggers: ["Invocación consciente", "Pánico (descontrol)"]
 wielders: ["Iván Raziel", "Korvan Raziel"]
 environments: ["Páramo del Olvido", "Kester-Vireo"]
 ---
-
 # Lux
 
 ## Qué es
@@ -45,6 +45,12 @@ Para dar velocidad, Lux endurece los tendones y multiplica la tensión de las fi
 - Iván aprende a encenderla por fracciones de segundo (cap. V).
 - La usa para el [[ability/puno-primordial|Puño Primordial]] (cap. IV, VII).
 
+## En El Arco de Korvan
+
+- Se describe como «fricción mística de Lux» y como densidad que endurece (sec. 01, 05).
+- Dren la condensa en láminas para sus catorce cortes (sec. 05-07).
+- El exceso de Lux quema tendones y capilares si no se disipa con el Estilo Equilibrado (sec. 01).
+
 ## Relaciones
 
 - [[phenomenon/umbra|Umbra]] — polo opuesto.
@@ -55,11 +61,13 @@ Para dar velocidad, Lux endurece los tendones y multiplica la tensión de las fi
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
 
 ## Véase también
 

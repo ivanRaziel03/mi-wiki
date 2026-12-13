@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - location
   - ano-primero
+  - arco-de-korvan
 type: "location"
 name: "Valle de ceniza"
 supertype: "Valle"
@@ -22,10 +23,9 @@ zone: ""
 founders: []
 customs: ""
 ---
-
 # Valle de ceniza
 
-## Quién es
+## Qué es
 
 El valle de ceniza aparece en los sueños de [[character/ivan-raziel|Iván]]. Bajo un cielo violeta, montañas de basalto flotan sin raíces sobre una llanura de ceniza. Un río de luz líquida cruza el valle sin ruido. A diez metros, la [[character/muchacha-del-valle|muchacha de cabello dorado]] extiende la mano hacia él.
 
@@ -35,6 +35,12 @@ En el undécimo mes, la visión vuelve con la [[object/pluma-de-la-sintesis|Plum
 
 - Iván sueña con el valle durante el séptimo mes (cap. IV).
 - La visión regresa en el undécimo mes, con los tres hilos de la Pluma (cap. VI).
+
+## En El Arco de Korvan
+
+- Es el plano compartido al que entra Razi durante el [[event/sueno-compartido|sueño compartido]] (sec. 01).
+- El paisaje incluye montañas flotantes, un río de luz líquida y una barrera invisible de alta frecuencia (sec. 01).
+- Una sombra colosal observa desde los picos y el plano «se negaba a concederle libertad de movimiento» (sec. 01).
 
 ## Por confirmar
 
@@ -50,8 +56,9 @@ En el undécimo mes, la visión vuelve con la [[object/pluma-de-la-sintesis|Plum
 
 ## Apariciones
 
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
 
 ## Véase también
 

@@ -63,8 +63,8 @@ En la visión del undécimo mes, la [[object/pluma-de-la-sintesis|Pluma]] muestr
 
 ## Apariciones
 
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
 
 ## Véase también
 

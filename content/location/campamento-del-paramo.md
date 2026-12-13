@@ -25,7 +25,7 @@ customs: "Tres escudillas cada noche; una frente a un asiento vacío."
 
 # Campamento del Páramo
 
-## Quién es
+## Qué es
 
 El campamento es el refugio que [[character/korvan-raziel|Korvan]] ha construido en el [[location/paramo-del-olvido|Páramo del Olvido]]. La choza es de madera y basalto, semienterrada en las dunas. Dentro hay un catre de piedra; fuera, una fogata, una piedra plana para servir la comida y un tronco seco donde Korvan se sienta.
 
@@ -49,12 +49,12 @@ Alrededor del fuego se entrenan las formas del [[ability/estilo-equilibrado|Esti
 
 ## Apariciones
 
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

@@ -1,6 +1,8 @@
 ---
 title: "Capítulo IV · El miedo a amar una vez más (días 61 a 240)"
 numero: 4
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -177,7 +179,7 @@ Korvan giró la cabeza hacia su alumno y asintió:
 —Así es. Y el trabajo de un verdadero Raziel es asegurarse de que la luz que dejamos a nuestro paso nunca sea de destrucción, sino de protección y guía.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[ability/estilo-equilibrado|Estilo Equilibrado]] — Habilidades
 - [[ability/puno-primordial|Puño Primordial]] — Habilidades

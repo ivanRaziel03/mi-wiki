@@ -47,7 +47,7 @@ Después de la [[event/adopcion-de-ivan-raziel|adopción]], Korvan se lo entrega
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

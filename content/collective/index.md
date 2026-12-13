@@ -56,13 +56,11 @@ Grupos informales —multitudes, tropas, bandas, pueblos en marcha— unidos por
 
 [[institution/index|Instituciones]] · [[object/index|Objetos]] · [[ability/index|Habilidades]] · [[construct/index|Constructos]] · [[species/index|Especies]] · [[character/index|Personajes]] · [[creature/index|Criaturas]] · [[phenomenon/index|Fenómenos]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
+- [[collective/los-once|Los once]] — Los once vecinos de Vardel-Nhar tomados como rehenes y expuestos en un tablado para obligar a Korvan a entrar en la garganta de Vael. Diez sobreviven.
+- [[collective/manada-rara|Manada Rara]] — Manada de lobos de cantera y cazadores dorados liderada por Muko en las cumbres del Planeta Inmaculado.
 - [[collective/tres-despertados|Tres despertados]] — Iván, Razi y Kimura: tres personas que despiertan sin memoria en el mismo instante, con tres corazones que comienzan a latir y un filamento de luz que los conecta.
 
 <!-- fichas:end -->

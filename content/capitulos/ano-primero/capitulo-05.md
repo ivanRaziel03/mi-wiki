@@ -1,6 +1,8 @@
 ---
 title: "Capítulo V · La masa de los hombres y el ruido de la ciudad (días 241 a 300)"
 numero: 5
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -307,7 +309,7 @@ Iván se levantó. Se retiró la venda, respirando con calma:
 —Esa es la percepción del Estilo Equilibrado —concluyó Korvan con orgullo—. Cuando logras sintonizar tu sistema nervioso con la Raíz Cósmica, el espacio que te rodea se convierte en una extensión de tus propios sentidos.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[ability/ancla|Ancla]] — Habilidades
 - [[ability/estilo-equilibrado|Estilo Equilibrado]] — Habilidades

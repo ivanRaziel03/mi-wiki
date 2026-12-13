@@ -30,7 +30,7 @@ affinities: ["Lux"]
 
 # Bestia de basalto
 
-## Quién es
+## Qué es
 
 La bestia de basalto es una criatura de tres metros de altura, cubierta de placas óseas como armadura, con mandíbulas capaces de triturar acero. Emerge de las profundidades de una gruta en la [[location/hondonada-de-basalto-negro|hondonada de basalto negro]].
 
@@ -51,7 +51,7 @@ Gira más rápido de lo que un cuerpo de tres metros debería girar. Su cola bar
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

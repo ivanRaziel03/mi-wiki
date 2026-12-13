@@ -57,7 +57,7 @@ El tercer hilo de la Pluma, el blanco, entra en esa sala. Korvan afirma que esa 
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
 
 ## Véase también
 

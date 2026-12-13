@@ -61,14 +61,13 @@ Cargos y dignidades con autoridad, requisitos, símbolos y portadores.
 
 [[institution/index|Instituciones]] · [[title/index|Títulos]] · [[character/index|Personajes]] · [[object/index|Objetos]] · [[family/index|Familias]] · [[zone/index|Zonas]] · [[location/index|Lugares]] · [[construct/index|Constructos]] · [[law/index|Leyes]] · [[collective/index|Colectivos]] · [[creature/index|Criaturas]] · [[phenomenon/index|Fenómenos]] · [[species/index|Especies]] · [[language/index|Lenguas]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
+- [[title/auditor|Auditor]] — Cargo que firma las operaciones de Praetoria-I con una tasa de éxito esperada. No se sabe si es una persona, un cargo o una institución.
 - [[title/cuarta-etapa|Cuarta Etapa]] — Nivel o procedencia de guerreros y mercenarios mencionado dos veces por Korvan. El texto no aclara si es un grado, una región o una organización.
+- [[title/el-yunque|El Yunque]] — Apodo del comandante Vesh, por sus hombros anchos y su terquedad. No cede terreno ni aunque el terreno ceda.
+- [[title/guardiana-absoluta|Guardiana absoluta]] — Cargo de Razi en el Planeta Inmaculado. Carga el peso de un mundo entero y de las seis esencias que unificó en su pecho.
 - [[title/heredero-raziel|Heredero Raziel]] — Título que Korvan concede a Iván el día 360: lleva su nombre, su legado y su historia, y hereda la causa de la Orden.
 
 <!-- fichas:end -->

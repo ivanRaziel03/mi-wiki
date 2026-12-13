@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - location
   - ano-primero
+  - arco-de-korvan
 type: "location"
 name: "Páramo del Olvido"
 supertype: "Desierto"
@@ -22,10 +23,9 @@ zone: "Frontera de las bestias colosales"
 founders: []
 customs: "El que sobrevive aprende a leer las grietas, la ceniza y el viento."
 ---
-
 # Páramo del Olvido
 
-## Quién es
+## Qué es
 
 El Páramo del Olvido es el desierto de ceniza y basalto donde [[character/ivan-raziel|Iván]] despierta sin memoria. [[character/korvan-raziel|Korvan]] vive allí exiliado. Su nombre no es una metáfora: según Korvan, borra las memorias de los muertos y los perdidos.
 
@@ -49,6 +49,13 @@ El paisaje es gris y duro. De día el sol calienta la piedra; de noche el frío 
 - La prueba de la bestia y la adopción ocurren en la hondonada y la choza (cap. VII).
 - El día 366, Iván y Korvan abandonan el Páramo (cap. VII).
 
+## En El Arco de Korvan
+
+- La choza es de madera y basalto semienterrada en las dunas grises (sec. 01-02).
+- El combate-apuesta se celebra en la [[location/hondonada-de-basalto-negro|hondonada]] y el entrenamiento avanzado en [[location/los-organos|los Órganos]] (sec. 03-05).
+- Las rutas de salida son desiertos sin agua, un cráter activo, una falla que se abre cada diez días y la [[location/garganta-de-vael|garganta de Vael]] (sec. 04).
+- Las [[object/sondas-vanguard-4|sondas Vanguard-4]] aparecen en un cañón del sector sur (sec. 03).
+
 ## Citas
 
 > «El Páramo del Olvido borra las memorias de los muertos y los perdidos, pero esas cadenas tienen memoria propia.» — Korvan, cap. II
@@ -64,13 +71,16 @@ El paisaje es gris y duro. De día el sol calienta la piedra; de noche el frío 
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-03|El Arco de Korvan · Sección 03]]
+- [[capitulos/arco-de-korvan/capitulo-04|El Arco de Korvan · Sección 04]]
 
 ## Véase también
 

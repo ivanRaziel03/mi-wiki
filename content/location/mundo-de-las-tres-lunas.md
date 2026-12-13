@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - location
   - ano-primero
+  - arco-de-korvan
 type: "location"
 name: "Mundo de las tres lunas"
 supertype: "Mundo"
@@ -22,7 +23,6 @@ zone: ""
 founders: []
 customs: ""
 ---
-
 # Mundo de las tres lunas
 
 ## Qué es
@@ -41,6 +41,11 @@ El texto no revela nada más del mundo: ni su nombre, ni sus habitantes, ni si l
 - La Pluma se enciende sola una noche, meses después de la llegada de Iván (cap. VI).
 - La profecía de la tormenta queda ligada a ese otro extremo del hilo (cap. VI).
 
+## En El Arco de Korvan
+
+- El [[location/planeta-inmaculado|Planeta Inmaculado]], mundo de Razi, tiene tres lunas, selva primordial y árboles de trescientos metros (sec. 01).
+- La coincidencia con el *mundo con tres lunas* de *Año Primero* es fuerte, pero el texto no los identifica: **Por confirmar**.
+
 ## Por confirmar
 
 - Su nombre.
@@ -57,7 +62,8 @@ El texto no revela nada más del mundo: ni su nombre, ni sus habitantes, ni si l
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
 
 ## Véase también
 

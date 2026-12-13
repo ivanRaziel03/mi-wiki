@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - trait
   - ano-primero
+  - arco-de-korvan
 type: "trait"
 name: "Dogma de los lazos como debilidad"
 supertype: "Rasgo"
@@ -18,7 +19,6 @@ significance: "Central en el arco de Korvan: su ruptura permite la adopción de 
 anti_trait: ""
 empowered_abilities: []
 ---
-
 # Dogma de los lazos como debilidad
 
 ## Qué es
@@ -35,6 +35,12 @@ El día 360, cuando la [[species/bestia-de-basalto|bestia]] está a punto de mat
 - Lo repite como mantra mientras ve a Iván en la fosa (cap. VII).
 - Lo rompe al salvar a Iván y adoptarlo (cap. VII).
 
+## En El Arco de Korvan
+
+- Iván lo confronta: «Dijiste que los lazos eran debilidad. Y después, de rodillas, me dijiste que era mentira» (sec. 02).
+- Korvan responde: «Dije muchas cosas» (sec. 02).
+- El dogma se rompe en la práctica: lo que salva a Iván de la ruptura es que Korvan lo sostiene (sec. 09).
+
 ## Citas
 
 > «Los lazos son debilidad, Iván. Quien ama en esta guerra le regala un cuchillo al enemigo para que se lo clave en la espalda.» — cap. IV
@@ -50,8 +56,10 @@ El día 360, cuando la [[species/bestia-de-basalto|bestia]] está a punto de mat
 
 ## Apariciones
 
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-02|El Arco de Korvan · Sección 02]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

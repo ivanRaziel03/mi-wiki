@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - event
   - ano-primero
+  - arco-de-korvan
 type: "event"
 name: "Partida del Páramo"
 supertype: "Evento"
@@ -32,7 +33,6 @@ relations: ["Korvan e Iván: padre e hijo"]
 titles: ["Heredero Raziel"]
 constructs: []
 ---
-
 # Partida del Páramo
 
 ## Qué es
@@ -54,6 +54,15 @@ Iván mira la choza de madera por última vez. El desierto que parecía una pris
 - Llevan la [[object/pluma-de-la-sintesis|Pluma de la Síntesis]] y la causa de la [[institution/orden-raziel|Orden Raziel]].
 - Termina el año de entrenamiento y comienza la siguiente etapa.
 
+## En El Arco de Korvan
+
+- La partida ocurre tras el hallazgo de las [[object/sondas-vanguard-4|sondas]], sin cinturón y sin llegar al día 366 (sec. 03).
+- Korvan e Iván deciden abandonar el Páramo esa misma noche (sec. 03).
+- La obra termina con la muerte de Korvan, no con la partida: **divergencia de continuidad** respecto de *Año Primero*.
+
+> [!warning] Continuidad
+> *El Arco de Korvan* no puede ser una continuación directa de *Año Primero*: reescribe el tramo final y mata a Korvan. Se documenta como obra independiente.
+
 ## Relaciones
 
 - [[character/ivan-raziel|Iván Raziel]] — parte como heredero.
@@ -64,7 +73,8 @@ Iván mira la choza de madera por última vez. El desierto que parecía una pris
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-03|El Arco de Korvan · Sección 03]]
 
 ## Véase también
 

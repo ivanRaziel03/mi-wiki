@@ -67,7 +67,7 @@ Cuando vuelve en sí, está de rodillas junto al animal, temblando y sin recorda
 
 ## Apariciones
 
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
 
 ## Véase también
 

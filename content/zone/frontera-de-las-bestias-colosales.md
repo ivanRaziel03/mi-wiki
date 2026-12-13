@@ -23,7 +23,7 @@ principles: ["Nadie baja solo si quiere volver."]
 
 # Frontera de las bestias colosales
 
-## Quién es
+## Qué es
 
 La frontera de las bestias colosales es la zona más peligrosa del [[location/paramo-del-olvido|Páramo del Olvido]]. Está formada por basalto negro, arena fina y grutas de las que emergen las [[species/bestia-de-basalto|bestias de basalto]]. El viento levanta polvo oscuro y el aire huele a hierro viejo.
 
@@ -43,7 +43,7 @@ Dentro de la zona se encuentra la [[location/hondonada-de-basalto-negro|hondonad
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
 
 ## Véase también
 

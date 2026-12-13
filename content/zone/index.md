@@ -47,10 +47,6 @@ aliases:
 
 [[phenomenon/index|Fenómenos]] · [[zone/index|Zonas]] · [[collective/index|Colectivos]] · [[title/index|Títulos]] · [[construct/index|Constructos]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

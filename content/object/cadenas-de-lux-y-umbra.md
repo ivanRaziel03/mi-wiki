@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - object
   - ano-primero
+  - arco-de-korvan
 type: "object"
 name: "Cadenas de Lux y Umbra"
 supertype: "Artefacto"
@@ -24,7 +25,6 @@ location: "Muñecas de Iván Raziel"
 language: ""
 affinities: ["Lux", "Umbra", "Raíz Cósmica"]
 ---
-
 # Cadenas de Lux y Umbra
 
 ## Qué son
@@ -50,6 +50,12 @@ Las cadenas son dos torrentes de energía primordial incrustados en las muñecas
 - Casi se funden en la [[location/fosa-del-claro|fosa del claro]] (cap. V) y en la prueba de la bestia (cap. VII).
 - Al final, Iván las lleva con orgullo, listas para desplegarse «con justicia» (cap. VII).
 
+## En El Arco de Korvan
+
+- Pueden encenderse por partes: brazo, hombro, torso (sec. 08-09).
+- Durante la [[event/ruptura-de-ivan|ruptura]], se funden en una sola cuerda negra y dorada y los ojos de Iván se vuelven dos pozos negros con un anillo dorado (sec. 09).
+- Korvan las apaga abriendo su propio cauce y absorbiendo el desborde (sec. 09).
+
 ## Relaciones
 
 - [[character/ivan-raziel|Iván Raziel]] — portador.
@@ -61,13 +67,15 @@ Las cadenas son dos torrentes de energía primordial incrustados en las muñecas
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-08|El Arco de Korvan · Sección 08]]
+- [[capitulos/arco-de-korvan/capitulo-09|El Arco de Korvan · Sección 09]]
 
 ## Véase también
 

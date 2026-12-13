@@ -45,10 +45,6 @@ Idiomas con fonología, gramática, léxico, escritura y áreas de extensión.
 
 [[construct/index|Constructos]] · [[location/index|Lugares]] · [[language/index|Lenguas]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

@@ -65,6 +65,15 @@ Seres no racionales o monstruosos, con cuerpo, hábitos, instintos y habilidades
 
 [[species/index|Especies]] · [[trait/index|Rasgos]] · [[ability/index|Habilidades]] · [[language/index|Lenguas]] · [[location/index|Lugares]] · [[zone/index|Zonas]]
 
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+- [[creature/cazadores-dorados|Cazadores Dorados]] — Pequeños animales blancos y peludos con manchas de oro, llamados «los Demonios». Ronronean y duermen en círculo alrededor de Muko.
+- [[creature/criaturas-de-umbra|Criaturas de Umbra]] — Criaturas que crecen dentro de la piedra de Namar-Kor cuando la infección de Umbra se mezcla con las semillas cósmicas de los habitantes. Cazan en los túneles de Nhal-Kor.
+- [[creature/muko|Muko]] — Lobo de Cantera colosal, de granito vivo con vetas de cuarzo y oro que conducen calor. Lidera la Manada Rara y duerme a los pies del lecho de Razi.
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

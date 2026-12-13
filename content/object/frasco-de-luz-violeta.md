@@ -50,7 +50,7 @@ El texto no explica qué contiene el frasco ni para qué sirve. El tercer hilo d
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
 
 ## Véase también
 

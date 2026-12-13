@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - location
   - ano-primero
+  - arco-de-korvan
 type: "location"
 name: "Kester-Vireo"
 supertype: "Metrópoli"
@@ -22,10 +23,9 @@ zone: ""
 founders: []
 customs: "La masa se mueve por avaricia o entretenimiento; el sufrimiento ajeno se convierte en mercancía."
 ---
-
 # Kester-Vireo
 
-## Quién es
+## Qué es
 
 Kester-Vireo es la metrópoli flotante a la que [[character/korvan-raziel|Korvan]] lleva a [[character/ivan-raziel|Iván]] en el noveno mes. Para un muchacho que llevaba casi un año entre silencio, rocas y ceniza, la ciudad es un impacto: miles de seres hablando distintos idiomas, carteles holográficos de neón, especias quemadas, aceite sintético y sudor.
 
@@ -37,6 +37,12 @@ En los niveles inferiores funciona el [[location/coliseo-clandestino-de-kester-v
 - Iván pelea tres combates en el Coliseo sin usar las cadenas (cap. V).
 - Korvan pierde todas sus monedas apostando contra él (cap. V).
 - Iván observa cómo el [[institution/consejo-comercial|Consejo Comercial]] trata a los mineros como herramientas prescindibles (cap. V).
+
+## En El Arco de Korvan
+
+- Se la menciona como «el Mercado de Kester-Vireo» y «el cinturón de Vireo» en anécdotas de Korvan (sec. 02).
+- Korvan compró allí una túnica y ceniza, y vendió una manta a un diplomático de seis brazos (sec. 02).
+- En esta obra no se viaja a Kester-Vireo ni se menciona el Coliseo: el registro es de mercado regional, no de metrópoli flotante.
 
 ## Citas
 
@@ -51,7 +57,8 @@ En los niveles inferiores funciona el [[location/coliseo-clandestino-de-kester-v
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/arco-de-korvan/capitulo-02|El Arco de Korvan · Sección 02]]
 
 ## Véase también
 

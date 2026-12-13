@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - institution
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "institution"
 name: "Orden Raziel"
 supertype: "Orden"
@@ -20,7 +22,6 @@ allies: []
 adversaries: ["Modeladores"]
 constructs: ["Doble Senda"]
 ---
-
 # Orden Raziel
 
 ## Qué es
@@ -49,6 +50,19 @@ Korvan creía ser el último eslabón de una cadena destinada a romperse en el d
 - La torre de observación y el templo de basalto son ruinas de la Orden (cap. V-VI).
 - Iván hereda el nombre y la causa (cap. VII).
 
+## En El Arco de Korvan
+
+- El epígrafe de la obra procede de los «Registros de la Orden Raziel» (sec. 01).
+- Korvan es llamado «el invencible caballero de la Orden» (sec. 02).
+
+## En Korvan y Errant
+
+- [[character/korvan-raziel|Korvan]] y [[character/errant|Errant]] son llamados «Guardianes Raziel» y llevan uniforme de intervención (cap. 41).
+- Son desplegados por la comandante de una nave de los [[institution/modeladores|Modeladores]] hacia la purificación de [[location/namar-kor|Namar-Kor]] (cap. 41).
+
+> [!warning] Por confirmar
+> En este fragmento Korvan dice «Nosotros somos los Modeladores» (cap. 41), lo que contradice la imagen de la Orden como enemiga de los Modeladores que da *Año Primero*. Puede tratarse de una etapa de juventud o de una línea alterna: el texto no lo aclara. No se fusionan ambas versiones.
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — veterano y guardián.
@@ -60,11 +74,14 @@ Korvan creía ser el último eslabón de una cadena destinada a romperse en el d
 
 ## Apariciones
 
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-04|Capítulo IV · El miedo a amar una vez más]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-02|El Arco de Korvan · Sección 02]]
+- [[capitulos/korvan-y-errant/capitulo-41|Korvan y Errant · Capítulo 41]]
 
 ## Véase también
 

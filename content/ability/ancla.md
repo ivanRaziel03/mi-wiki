@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Ancla"
 supertype: "Principio"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: ["Piedra blanca"]
 systems: []
 ---
-
 # Ancla
 
 ## Qué es
@@ -52,6 +52,14 @@ El Ancla es el principio que permite usar [[phenomenon/umbra|Umbra]] sin perder 
 - Iván usa la piedra blanca en la [[location/fosa-del-claro|fosa del claro]] (cap. V).
 - En la prueba de la bestia, la piedra queda tapada y usa su nombre (cap. VII).
 
+## En El Arco de Korvan
+
+- El término aparece también como grito de Vesh: «Soy el ancla» (sec. 08).
+- En ese uso designa gravedad personal, no el principio mental para sostener Umbra.
+
+> [!warning] Homónimo
+> Son dos conceptos distintos. Para el poder de Vesh, véase [[ability/densidad-de-vesh|Densidad de Vesh]].
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -62,8 +70,9 @@ El Ancla es el principio que permite usar [[phenomenon/umbra|Umbra]] sin perder 
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-08|El Arco de Korvan · Sección 08]]
 
 ## Véase también
 

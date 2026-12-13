@@ -30,7 +30,7 @@ affinities: ["Lux", "Umbra"]
 
 # Ciervo de las cenizas
 
-## Quién es
+## Qué es
 
 El ciervo de las cenizas es una bestia de cuatro cuernos, del tamaño de un perro grande, que se mueve con soltura entre las grietas del [[location/paramo-del-olvido|Páramo del Olvido]]. Se detiene cada pocos pasos a olfatear la roca.
 
@@ -49,7 +49,7 @@ Cuando [[character/ivan-raziel|Iván]] lo encuentra durante su primera cacería,
 
 ## Apariciones
 
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
 
 ## Véase también
 

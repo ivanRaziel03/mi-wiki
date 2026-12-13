@@ -37,6 +37,12 @@ Representaciones cartográficas del mundo, organizadas en capas y jerarquías.
 
 [[map/index|Mapas]] · [[location/index|Lugares]]
 
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

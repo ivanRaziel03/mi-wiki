@@ -65,7 +65,7 @@ La multitud duda entre abuchear y aplaudir. Korvan, que apostó todas sus moneda
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
 
 ## Véase también
 

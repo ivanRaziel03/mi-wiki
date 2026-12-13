@@ -1,6 +1,8 @@
 ---
 title: "Prólogo · El despertar simultáneo"
 numero: 0
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -15,7 +17,7 @@ En un mismo instante, Iván, Razi y Kimura despertaron sin memoria. Justo entonc
 Nadie en el multiverso lo sospechaba, pero sus destinos se cruzarían. Un filamento de luz los conectaba a través de los universos.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[character/kimura|Kimura]] — Personajes
 - [[character/razi|Razi]] — Personajes

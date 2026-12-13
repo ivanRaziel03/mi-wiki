@@ -25,7 +25,7 @@ customs: ""
 
 # Torre de observación Raziel
 
-## Quién es
+## Qué es
 
 La torre de observación es una ruina de la [[institution/orden-raziel|Orden Raziel]] en los desfiladeros del sur del [[location/paramo-del-olvido|Páramo]]. [[character/ivan-raziel|Iván]] y [[character/korvan-raziel|Korvan]] la encuentran durante una caminata del décimo mes.
 
@@ -46,7 +46,7 @@ Las paredes están cubiertas de inscripciones en una lengua que Iván no compren
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
 
 ## Véase también
 

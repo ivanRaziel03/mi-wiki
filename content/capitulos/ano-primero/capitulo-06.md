@@ -1,6 +1,8 @@
 ---
 title: "Capítulo VI · Los nombres de lo que construimos (días 301 a 330)"
 numero: 6
+obra: "Año Primero"
+fuente: "LUCES DEL DESTINO — Año Primero (pulido).pdf"
 estado: "publicado"
 tags:
   - capitulo
@@ -143,7 +145,7 @@ La víspera del duodécimo mes en el Páramo estuvo dedicada a la lectura de los
 Iván contempló los símbolos tallados en el pergamino, sintiendo cómo cada enseñanza encajaba con las experiencias vividas en su propio cuerpo durante el año de entrenamiento.
 
 <!-- entidades:start -->
-## Entidades de este capítulo
+## Entidades de esta sección
 
 - [[ability/estilo-equilibrado|Estilo Equilibrado]] — Habilidades
 - [[character/ivan-raziel|Iván Raziel]] — Personajes

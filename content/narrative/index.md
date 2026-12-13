@@ -65,14 +65,12 @@ Relatos, mitos, crónicas e historias con las que el mundo se cuenta a sí mismo
 
 [[narrative/index|Narrativas]] · [[character/index|Personajes]] · [[institution/index|Instituciones]] · [[event/index|Eventos]] · [[object/index|Objetos]] · [[location/index|Lugares]] · [[species/index|Especies]] · [[creature/index|Criaturas]] · [[trait/index|Rasgos]] · [[collective/index|Colectivos]] · [[zone/index|Zonas]] · [[ability/index|Habilidades]] · [[phenomenon/index|Fenómenos]] · [[language/index|Lenguas]] · [[family/index|Familias]] · [[relation/index|Relaciones]] · [[title/index|Títulos]] · [[construct/index|Constructos]] · [[law/index|Leyes]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
 - [[narrative/ano-primero|Año Primero]] — Primer libro de la novela Soledad y tormenta: el heredero Raziel. Narra los 366 días de Iván en el Páramo del Olvido, desde su despertar sin memoria hasta su adopción y partida.
+- [[narrative/el-arco-de-korvan|El Arco de Korvan]] — Obra independiente de Luces del Destino: el último año de Korvan en el Páramo, la emboscada de la garganta de Vael y la muerte del maestro ante su heredero.
+- [[narrative/korvan-y-errant|Korvan y Errant]] — Fragmento de tres capítulos (39–41) sobre la purificación de Namar-Kor: Korvan y Errant, dos guardianes con dos métodos incompatibles de salvación.
 - [[narrative/la-tormenta-y-el-que-lleva-cadenas|La tormenta y el que lleva cadenas]] — Profecía contenida en la Pluma de la Síntesis: «Cuando la tormenta despierte, buscará al que lleva cadenas». Su cumplimiento queda fuera de Año Primero.
 
 <!-- fichas:end -->

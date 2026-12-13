@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - character
   - ano-primero
+  - arco-de-korvan
 type: "character"
 name: "Razi"
 supertype: "Protagonist"
@@ -29,7 +30,6 @@ family: []
 friends: ["Iván Raziel", "Kimura"]
 rivals: []
 ---
-
 # Razi
 
 ## Quién es
@@ -42,6 +42,17 @@ Su historia se desarrolla fuera de este libro. En el texto de *Año Primero* no 
 
 - Despierta sin memoria junto a Iván y Kimura (prólogo).
 - Su destino se cruza con el de los otros dos a través de un filamento de luz (prólogo).
+
+## En El Arco de Korvan
+
+- Tiene quince años y es la [[title/guardiana-absoluta|guardiana absoluta]] del [[location/planeta-inmaculado|Planeta Inmaculado]] (sec. 01).
+- Tras meses de acondicionamiento extremo, ha unificado en su pecho las seis [[phenomenon/esencias-elementales|esencias elementales]] (sec. 01).
+- Duerme en la [[location/cueva-del-cenit|cueva del Cenit]], custodiada por [[creature/muko|Muko]] y los [[creature/cazadores-dorados|Cazadores Dorados]] (sec. 01).
+- El [[event/sueno-compartido|sueño compartido]] la lleva al plano de ceniza, donde ve a Iván y a una sombra colosal (sec. 01).
+- Despierta gritando «¡Iván!» sin haber oído nunca ese nombre y decide buscar al «Cazador» (sec. 01).
+
+> [!note] Por confirmar
+> El texto no la identifica con la [[character/muchacha-del-valle|muchacha del valle]] de *Año Primero*, ni describe su cabello. La relación entre ambas queda como inferencia.
 
 ## Por confirmar
 
@@ -57,7 +68,8 @@ Su historia se desarrolla fuera de este libro. En el texto de *Año Primero* no 
 
 ## Apariciones
 
-- [[capitulos/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
+- [[capitulos/ano-primero/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
 
 ## Véase también
 

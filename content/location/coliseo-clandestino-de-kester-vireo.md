@@ -25,7 +25,7 @@ customs: "Se apuesta por cada combate; el público abuchea si no hay sangre."
 
 # Coliseo clandestino de Kester-Vireo
 
-## Quién es
+## Qué es
 
 El Coliseo clandestino está en el nivel inferior de una plaza subterránea de [[location/kester-vireo|Kester-Vireo]]. La arena está delimitada por barrotes de hierro y rodeada por gradas repletas de apostadores. El público quiere sangre y abuchea al muchacho flaco que no la da.
 
@@ -47,7 +47,7 @@ El Coliseo clandestino está en el nivel inferior de una plaza subterránea de [
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
 
 ## Véase también
 

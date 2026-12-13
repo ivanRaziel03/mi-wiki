@@ -38,6 +38,12 @@ Puntos de interés situados sobre un mapa mediante coordenadas.
 
 [[map/index|Mapas]] · [[zone/index|Zonas]]
 
+<!-- fichas:start -->
+## Fichas de esta categoría
+
+
+<!-- fichas:end -->
+
 ## Navegación
 
 [[index|← Volver al índice general]] · [[onlyworlds/index|Esquema OnlyWorlds]]

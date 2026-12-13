@@ -55,7 +55,7 @@ Cuando la visión termina, la sala ya no está, pero la voz sigue en algún luga
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
 
 ## Véase también
 

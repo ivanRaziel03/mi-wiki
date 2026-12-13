@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - object
   - ano-primero
+  - arco-de-korvan
 type: "object"
 name: "Tercera escudilla"
 supertype: "Símbolo"
@@ -24,7 +25,6 @@ location: "Campamento del Páramo"
 language: ""
 affinities: []
 ---
-
 # Tercera escudilla
 
 ## Qué es
@@ -39,6 +39,11 @@ Al llegar la madrugada, Korvan recoge la escudilla intacta, la limpia con un pa�
 - Korvan confiesa que la escudilla era para su hermano de armas y para los que dejó atrás en las purificaciones (cap. VI).
 - El rito se mantiene hasta la partida del Páramo (cap. VII).
 
+## En El Arco de Korvan
+
+- Korvan la guarda en el zurrón al partir del Páramo: es «la que había guardado para el hermano que no estaba» (sec. 03).
+- El dato resuelve el destinatario de la tercera escudilla que *Año Primero* dejaba **Por confirmar**.
+
 ## Por confirmar
 
 - Si la escudilla viaja con ellos el día 366: el texto no lo dice.
@@ -52,8 +57,9 @@ Al llegar la madrugada, Korvan recoge la escudilla intacta, la limpia con un pa�
 
 ## Apariciones
 
-- [[capitulos/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-06|Capítulo VI · Los nombres de lo que construimos]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-03|El Arco de Korvan · Sección 03]]
 
 ## Véase también
 

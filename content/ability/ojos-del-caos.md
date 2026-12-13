@@ -5,6 +5,7 @@ tags:
   - onlyworlds
   - ability
   - ano-primero
+  - arco-de-korvan
 type: "ability"
 name: "Ojos del Caos"
 supertype: "Técnica"
@@ -24,7 +25,6 @@ locus: "Páramo del Olvido"
 instruments: []
 systems: []
 ---
-
 # Ojos del Caos
 
 ## Qué es
@@ -46,6 +46,11 @@ Los Ojos del Caos son una técnica de percepción que muestra **lo que quiere se
 - Iván la usa contra la [[species/bestia-de-basalto|bestia de basalto]]: ve el temblor antes de que la bestia se mueva (cap. VII).
 - En la prueba, los Ojos le muestran la línea de la embestida, pero el cuerpo no le obedece (cap. VII).
 
+## En El Arco de Korvan
+
+- Iván lee en Vesh «un peso oscuro y lento, el de alguien que carga algo que no escogió» (sec. 08).
+- Los Ojos del Caos revelan las grietas del temple de Vesh y permiten golpear la de la espalda (sec. 08).
+
 ## Relaciones
 
 - [[character/korvan-raziel|Korvan Raziel]] — maestro.
@@ -56,8 +61,9 @@ Los Ojos del Caos son una técnica de percepción que muestra **lo que quiere se
 
 ## Apariciones
 
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-08|El Arco de Korvan · Sección 08]]
 
 ## Véase también
 

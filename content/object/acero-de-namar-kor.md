@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - object
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "object"
 name: "Acero de Namar-Kor"
 supertype: "Material"
@@ -24,7 +26,6 @@ location: "Por confirmar"
 language: ""
 affinities: []
 ---
-
 # Acero de Namar-Kor
 
 ## Qué es
@@ -38,6 +39,12 @@ No se dice si Namar-Kor es una ciudad, un taller de forja, un maestro o una téc
 ## En Año Primero
 
 - Korvan lo menciona al despedirse del Páramo (cap. VII).
+
+## En las obras nuevas
+
+- *El Arco de Korvan* y *Korvan y Errant* tratan Namar-Kor como un lugar concreto: un planeta de selvas negras, ciudades excavadas y fraguas (sec. 02; cap. 41).
+- La ficha de este objeto queda como material asociado al mundo, no como definición del topónimo.
+- Véase [[location/namar-kor|Namar-Kor]] para el lugar.
 
 ## Por confirmar
 
@@ -53,7 +60,9 @@ No se dice si Namar-Kor es una ciudad, un taller de forja, un maestro o una téc
 
 ## Apariciones
 
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-02|El Arco de Korvan · Sección 02]]
+- [[capitulos/korvan-y-errant/capitulo-41|Korvan y Errant · Capítulo 41]]
 
 ## Véase también
 

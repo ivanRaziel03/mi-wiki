@@ -5,6 +5,8 @@ tags:
   - onlyworlds
   - phenomenon
   - ano-primero
+  - arco-de-korvan
+  - korvan-y-errant
 type: "phenomenon"
 name: "Umbra"
 supertype: "Energía primordial"
@@ -20,7 +22,6 @@ triggers: ["Invocación consciente", "Pánico (descontrol)"]
 wielders: ["Iván Raziel", "Korvan Raziel"]
 environments: ["Páramo del Olvido", "Kester-Vireo"]
 ---
-
 # Umbra
 
 ## Qué es
@@ -45,6 +46,16 @@ Si el portador se sumerge demasiado profundo sin un ancla clara, la sombra le bo
 - Iván la usa para cazar y para la [[ability/palma-del-vacio|Palma del Vacío]] (cap. III, V).
 - En la prueba de la bestia, el vacío casi lo borra (cap. VII).
 
+## En El Arco de Korvan
+
+- Se la llama «vacío paralizante de Umbra» y se manifiesta como disolución del cuerpo (sec. 01).
+- La [[ability/palma-del-vacio|Palma del Vacío]] la usa para atravesar materia y golpes (sec. 05).
+
+## En Korvan y Errant
+
+- La infección de Umbra contamina el núcleo de [[location/nhal-kor|Nhal-Kor]] y produce [[creature/criaturas-de-umbra|criaturas]] (cap. 41).
+- El [[location/desierto-de-sombras|Desierto de Sombras]] filtra Umbra por sus grietas durante la noche (cap. 39).
+
 ## Relaciones
 
 - [[phenomenon/lux|Lux]] — polo opuesto.
@@ -56,11 +67,15 @@ Si el portador se sumerge demasiado profundo sin un ancla clara, la sombra le bo
 
 ## Apariciones
 
-- [[capitulos/capitulo-01|Capítulo I · Tres corazones]]
-- [[capitulos/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
-- [[capitulos/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
-- [[capitulos/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
-- [[capitulos/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/ano-primero/capitulo-01|Capítulo I · Tres corazones]]
+- [[capitulos/ano-primero/capitulo-02|Capítulo II · La fiera en las cenizas del Páramo]]
+- [[capitulos/ano-primero/capitulo-03|Capítulo III · El precio de respirar sin miedo]]
+- [[capitulos/ano-primero/capitulo-05|Capítulo V · La masa de los hombres y el ruido de la ciudad]]
+- [[capitulos/ano-primero/capitulo-07|Capítulo VII · El nuevo miedo de Korvan y el heredero Raziel]]
+- [[capitulos/arco-de-korvan/capitulo-01|El Arco de Korvan · Sección 01]]
+- [[capitulos/arco-de-korvan/capitulo-05|El Arco de Korvan · Sección 05]]
+- [[capitulos/korvan-y-errant/capitulo-39|Korvan y Errant · Capítulo 39]]
+- [[capitulos/korvan-y-errant/capitulo-41|Korvan y Errant · Capítulo 41]]
 
 ## Véase también
 

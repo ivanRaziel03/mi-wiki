@@ -56,10 +56,6 @@ Rasgos que modifican a un personaje, criatura u objeto, física o socialmente.
 
 [[trait/index|Rasgos]] · [[ability/index|Habilidades]]
 
-
-
-
-
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

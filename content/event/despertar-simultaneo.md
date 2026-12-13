@@ -57,7 +57,7 @@ Nadie en el multiverso lo sospecha, pero sus destinos se cruzarán. Un filamento
 
 ## Apariciones
 
-- [[capitulos/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
+- [[capitulos/ano-primero/capitulo-00-prologo|Prólogo · El despertar simultáneo]]
 
 ## Véase también
 
