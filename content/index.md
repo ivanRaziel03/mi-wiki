@@ -1,5 +1,5 @@
 ---
-title: "Mi Wiki"
+title: "Inicio"
 description: "Wiki local basada en Quartz y el esquema oficial de OnlyWorlds."
 tags:
   - onlyworlds
