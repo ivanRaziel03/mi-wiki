@@ -1,0 +1,24 @@
+# Title Template - OnlyWorlds Standard
+# This is a base template for the Title element type
+
+id: ""
+name: ""
+description: ""
+
+# Mandate
+mandate:
+  authority: ""
+  eligibility: ""
+  grant_date: null
+  revoke_date: null
+  issuer: ""
+  body: ""
+
+# Holders
+holders:
+  current: []
+  historical: []
+
+# World
+world:
+  institution: ""

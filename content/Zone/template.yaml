@@ -1,0 +1,22 @@
+# Zone Template - OnlyWorlds Standard
+# This is a base template for the Zone element type
+
+id: ""
+name: ""
+description: ""
+
+# Scope
+scope:
+  role: ""
+  shape: ""
+  start_date: null
+  end_date: null
+  phenomena: []
+  linked_zones: []
+
+# World
+world:
+  context: ""
+  populations: []
+  titles: []
+  principles: []

@@ -1,0 +1,16 @@
+# Pin Template - OnlyWorlds Standard
+# This is a base template for the Pin element type
+
+id: ""
+name: ""
+description: ""
+
+# Details
+details:
+  map: ""
+  element: ""
+  element_type: ""
+  element_id: ""
+  x: null
+  y: null
+  z: null

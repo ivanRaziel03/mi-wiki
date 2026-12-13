@@ -1,0 +1,32 @@
+# Ability Template - OnlyWorlds Standard
+# This is a base template for the Ability element type
+
+id: ""
+name: ""
+description: ""
+
+# Mechanics
+mechanics:
+  activation: ""
+  duration: null
+  potency: null
+  range: null
+  effects: []
+
+# Origin
+origin:
+  source: ""
+  requirements: []
+
+# Users
+users:
+  characters: []
+  creatures: []
+  collective: ""
+  institutions: []
+
+# Costs
+costs:
+  energy: null
+  materials: []
+  penalties: []

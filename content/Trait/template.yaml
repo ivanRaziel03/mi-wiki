@@ -1,0 +1,30 @@
+# Trait Template - OnlyWorlds Standard
+# This is a base template for the Trait element type
+
+id: ""
+name: ""
+description: ""
+
+# Qualitative
+qualitative:
+  social_effects: ""
+  physical_effects: ""
+  functional_effects: ""
+  personality_effects: ""
+  behaviour_effects: ""
+
+# Quantitative
+quantitative:
+  charisma: null
+  coercion: null
+  competence: null
+  compassion: null
+  creativity: null
+  courage: null
+
+# Inheritance
+inheritance:
+  species: []
+  family: []
+  collective: []
+  institution: []

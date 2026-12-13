@@ -1,0 +1,26 @@
+# Location Template - OnlyWorlds Standard
+# This is a base template for the Location element type
+
+id: ""
+name: ""
+description: ""
+
+# Setting
+setting:
+  form: ""
+  function: ""
+  founding_date: null
+  parent_location: ""
+  vehicle: ""
+  populations: []
+  structures: []
+
+# World
+world:
+  zones: []
+  maps: []
+
+# Governance
+governance:
+  institutions: []
+  laws: []

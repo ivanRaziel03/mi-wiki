@@ -1,0 +1,29 @@
+# Institution Template - OnlyWorlds Standard
+# This is a base template for the Institution element type
+
+id: ""
+name: ""
+description: ""
+
+# Foundation
+foundation:
+  doctrine: ""
+  founding_date: null
+  parent_institution: ""
+
+# Claims
+claims:
+  zones: []
+  objects: []
+  locations: []
+
+# Operations
+operations:
+  activities: []
+  members: []
+  resources: []
+
+# World
+world:
+  author: ""
+  description: ""

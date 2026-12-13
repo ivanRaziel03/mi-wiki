@@ -1,0 +1,40 @@
+# Narrative Template - OnlyWorlds Standard
+# This is a base template for the Narrative element type
+
+id: ""
+name: ""
+description: ""
+
+# Context
+context:
+  story: ""
+  consequences: ""
+  start_date: null
+  end_date: null
+  order: null
+  parent_narrative: ""
+  protagonist: ""
+  antagonist: ""
+  narrator: ""
+  conservator: ""
+
+# Involves
+involves:
+  events: []
+  characters: []
+  objects: []
+  locations: []
+  species: []
+  creatures: []
+  institutions: []
+  traits: []
+  collectives: []
+  zones: []
+  abilities: []
+  phenomena: []
+  languages: []
+  families: []
+  relations: []
+  titles: []
+  constructs: []
+  laws: []

@@ -1,0 +1,25 @@
+# Family Template - OnlyWorlds Standard
+# This is a base template for the Family element type
+
+id: ""
+name: ""
+description: ""
+
+# Identity
+identity:
+  spirit: ""
+  history: ""
+  traditions: []
+  traits: []
+  abilities: []
+  languages: []
+
+# Members
+members:
+  count: null
+  notable_members: []
+
+# Assets
+assets:
+  objects: []
+  locations: []

@@ -1,0 +1,22 @@
+# Phenomenon Template - OnlyWorlds Standard
+# This is a base template for the Phenomenon element type
+
+id: ""
+name: ""
+description: ""
+
+# Mechanics
+mechanics:
+  expression: ""
+  effects: ""
+  duration: null
+  catalysts: []
+  empowerments: []
+
+# World
+world:
+  mythology: ""
+  system: ""
+  triggers: []
+  wielders: []
+  environments: []

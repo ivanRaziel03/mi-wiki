@@ -1,0 +1,39 @@
+# Creature Template - OnlyWorlds Standard
+# This is a base template for the Creature element type
+
+id: ""
+name: ""
+description: ""
+
+# Biology
+biology:
+  appearance: ""
+  weight: null
+  height: null
+  species: []
+  traits: []
+  abilities: []
+  languages: []
+
+# Behavior
+behavior:
+  habits: ""
+  demeanor: ""
+  traits: []
+  abilities: []
+  languages: []
+
+# World
+world:
+  status: ""
+  birth_date: null
+  location: ""
+  zone: ""
+
+# TTRPG
+ttrpg:
+  challenge_rating: null
+  hit_points: null
+  armor_class: null
+  speed: null
+  actions: []

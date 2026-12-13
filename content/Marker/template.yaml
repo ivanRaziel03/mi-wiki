@@ -1,0 +1,15 @@
+# Marker Template - OnlyWorlds Standard
+# Represents a graphical marker on a Map, such as a line (road, river) or polygon (zone, region)
+
+id: ""
+name: ""
+description: ""
+
+# Details
+details:
+  map: ""
+  zone: ""
+  x: null
+  y: null
+  z: null
+  order: null

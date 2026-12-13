@@ -1,0 +1,32 @@
+# Species Template - OnlyWorlds Standard
+# This is a base template for the Species element type
+
+id: ""
+name: ""
+description: ""
+
+# Biology
+biology:
+  appearance: ""
+  life_span: null
+  weight: null
+  nourishment: []
+  reproduction: []
+  adaptations: []
+
+# Psychology
+psychology:
+  instincts: ""
+  sociality: ""
+  temperament: ""
+  communication: ""
+  aggression: null
+  traits: []
+
+# World
+world:
+  role: ""
+  parent_species: ""
+  locations: []
+  zones: []
+  affinities: []

@@ -1,0 +1,21 @@
+# Map Template - OnlyWorlds Standard
+# This is a base template for the Map element type
+
+id: ""
+name: ""
+description: ""
+
+# Details
+details:
+  background_color: ""
+  hierarchy: null
+  width: null
+  height: null
+  depth: null
+  parent_map: ""
+  location: ""
+
+# Links
+links:
+  pins: []
+  markers: []

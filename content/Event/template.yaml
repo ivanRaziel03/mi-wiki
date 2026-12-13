@@ -1,0 +1,34 @@
+# Event Template - OnlyWorlds Standard
+# This is a base template for the Event element type
+
+id: ""
+name: ""
+description: ""
+
+# Nature
+nature:
+  history: ""
+  challenges: ""
+  consequences: ""
+  start_date: null
+  end_date: null
+  triggers: []
+
+# Involves
+involves:
+  characters: []
+  objects: []
+  locations: []
+  species: []
+  creatures: []
+  institutions: []
+  traits: []
+  collectives: []
+  zones: []
+  abilities: []
+  phenomena: []
+  languages: []
+  families: []
+  relations: []
+  titles: []
+  constructs: []

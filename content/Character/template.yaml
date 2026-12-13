@@ -1,0 +1,56 @@
+# Character Template - OnlyWorlds Standard
+# This is a base template for the Character element type
+
+id: ""
+name: ""
+description: ""
+
+# Constitution - Physical and mental attributes
+constitution:
+  physicality: ""
+  mentality: ""
+  height: null
+  weight: null
+  species: []
+  traits: []
+  abilities: []
+
+# Origins - Background and history
+origins:
+  background: ""
+  motivations: ""
+  birth_date: null
+  birthplace: ""
+
+# World - Current status and relationships
+world:
+  reputation: ""
+  location: ""
+  objects: []
+  institutions: []
+
+# Personality - Character traits
+personality:
+  charisma: null
+  coercion: null
+  competence: null
+  compassion: null
+  creativity: null
+  courage: null
+
+# Social - Relationships
+social:
+  family: []
+  friends: []
+  rivals: []
+
+# TTRPG - Optional game statistics
+ttrpg:
+  level: null
+  hit_points: null
+  STR: null
+  DEX: null
+  CON: null
+  INT: null
+  WIS: null
+  CHA: null

@@ -1,0 +1,19 @@
+# World Definition - OnlyWorlds Standard
+# This file defines the overarching world container, settings, and metadata
+
+id: "mi-wiki-world"
+name: "MI Wiki World"
+description: |
+  A comprehensive worldbuilding wiki using the OnlyWorlds schema system.
+  This wiki organizes fictional elements into 22 distinct element types for 
+  systematic worldbuilding and knowledge management.
+image_url: ""
+time_unit: "year"
+mass_unit: "kg"
+distance_unit: "m"
+
+created_at: "2026-12-13T00:00:00Z"
+public_read: true
+
+# Element Types (OnlyWorlds 22 categories)
+# Character, Creature, Species, Family, Collective, Institution, Location, Object, Construct, Ability, Trait, Title, Language, Law, Event, Narrative, Phenomenon, Relation, Map, Pin, Marker, Zone

@@ -1,0 +1,19 @@
+# Law Template - OnlyWorlds Standard
+# This is a base template for the Law element type
+
+id: ""
+name: ""
+description: ""
+
+# Code
+code:
+  declaration: ""
+  purpose: ""
+  date: null
+  parent_law: ""
+  penalties: []
+
+# World
+world:
+  author: ""
+  description: ""

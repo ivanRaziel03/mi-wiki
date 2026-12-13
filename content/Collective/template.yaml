@@ -1,0 +1,26 @@
+# Collective Template - OnlyWorlds Standard
+# This is a base template for the Collective element type
+
+id: ""
+name: ""
+description: ""
+
+# Formation
+formation:
+  composition: ""
+  count: null
+  formation_date: null
+  operator: ""
+  equipment: []
+
+# Dynamics
+dynamics:
+  activity: ""
+  culture: ""
+  leadership: ""
+  conflicts: []
+
+# World
+world:
+  locations: []
+  zones: []

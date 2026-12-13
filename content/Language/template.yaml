@@ -1,0 +1,21 @@
+# Language Template - OnlyWorlds Standard
+# This is a base template for the Language element type
+
+id: ""
+name: ""
+description: ""
+
+# Structure
+structure:
+  phonology: ""
+  grammar: ""
+  lexicon: ""
+  writing: ""
+  classification: ""
+
+# World
+world:
+  status: ""
+  spread: []
+  speakers: []
+  families: []

@@ -1,0 +1,25 @@
+# Construct Template - OnlyWorlds Standard
+# This is a base template for the Construct element type
+
+id: ""
+name: ""
+description: ""
+
+# Nature
+nature:
+  rationale: ""
+  history: ""
+  status: ""
+  reach: ""
+  start_date: null
+  end_date: null
+
+# Function
+function:
+  purpose: ""
+  operation: ""
+
+# World
+world:
+  location: ""
+  zones: []

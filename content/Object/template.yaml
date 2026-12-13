@@ -1,0 +1,25 @@
+# Object Template - OnlyWorlds Standard
+# This is a base template for the Object element type
+
+id: ""
+name: ""
+description: ""
+
+# Form
+form:
+  aesthetics: ""
+  weight: null
+  amount: null
+  parent_object: ""
+  materials: []
+  technology: []
+
+# Function
+function:
+  purpose: ""
+  use: ""
+
+# World
+world:
+  location: ""
+  zones: []

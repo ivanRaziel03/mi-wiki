@@ -1,0 +1,34 @@
+# Relation Template - OnlyWorlds Standard
+# This is a base template for the Relation element type
+
+id: ""
+name: ""
+description: ""
+
+# Nature
+nature:
+  background: ""
+  start_date: null
+  end_date: null
+  intensity: null
+  actor: ""
+  events: []
+
+# Involves
+involves:
+  characters: []
+  objects: []
+  locations: []
+  species: []
+  creatures: []
+  institutions: []
+  traits: []
+  collectives: []
+  zones: []
+  abilities: []
+  phenomena: []
+  languages: []
+  families: []
+  titles: []
+  constructs: []
+  narratives: []
