@@ -53,6 +53,8 @@ Wiki local construida con [Quartz](https://quartz.jzhao.xyz/) y el esquema ofici
 
 
 
+
+
 <!-- ingesta:start -->
 ## Año Primero
 
@@ -83,13 +85,13 @@ Novela **Soledad y tormenta: el heredero Raziel**, libro *Año Primero — El de
 | [[institution/index\|Instituciones]] | 3 |
 | [[language/index\|Lenguas]] | 1 |
 | [[law/index\|Leyes]] | 1 |
-| [[location/index\|Lugares]] | 8 |
+| [[location/index\|Lugares]] | 12 |
 | [[narrative/index\|Narrativas]] | 2 |
-| [[object/index\|Objetos]] | 6 |
+| [[object/index\|Objetos]] | 7 |
 | [[character/index\|Personajes]] | 9 |
 | [[trait/index\|Rasgos]] | 3 |
 | [[relation/index\|Relaciones]] | 2 |
-| [[title/index\|Títulos]] | 1 |
+| [[title/index\|Títulos]] | 2 |
 | [[zone/index\|Zonas]] | 1 |
 
 <!-- ingesta:end -->

@@ -39,7 +39,7 @@ Las cadenas son dos torrentes de energía primordial incrustados en las muñecas
 - **Cobran distinto.** Lux daña el cuerpo; Umbra daña la mente.
 - **Se alimentan del pánico.** Cuanto más miedo, más se desbocan.
 - **Pueden fundirse.** Si Iván deja de conducirlas, la dorada y la negra se buscan y se funden en una sola cuerda. El lugar donde estaban las letras de su nombre se llena de ceniza.
-- **Límite de once segundos.** Al encenderlas juntas en la fosa del claro, Iván aguanta once segundos antes de vomitar (cap. V). En la prueba de la bestia, lleva dieciséis minutos encendiendo y apagando y casi se funden (cap. VII).
+- **Límite de once segundos.** Al encenderlas juntas en la [[location/fosa-del-claro|fosa del claro]], Iván aguanta once segundos antes de vomitar (cap. V). En la prueba de la bestia, lleva dieciséis minutos encendiendo y apagando y casi se funden (cap. VII).
 - **El nombre como ancla.** Cuando las cadenas tiran de él, Iván se agarra a su nombre para no perder el mundo.
 
 ## En Año Primero
@@ -47,7 +47,7 @@ Las cadenas son dos torrentes de energía primordial incrustados en las muñecas
 - Iván despierta con ellas (cap. I).
 - Korvan le enseña a dosificarlas con el [[ability/estilo-equilibrado|Estilo Equilibrado]] (cap. III-V).
 - Iván las usa para cazar al [[species/ciervo-de-las-cenizas|ciervo de las cenizas]] (cap. III).
-- Casi se funden en la fosa del claro (cap. V) y en la prueba de la bestia (cap. VII).
+- Casi se funden en la [[location/fosa-del-claro|fosa del claro]] (cap. V) y en la prueba de la bestia (cap. VII).
 - Al final, Iván las lleva con orgullo, listas para desplegarse «con justicia» (cap. VII).
 
 ## Relaciones

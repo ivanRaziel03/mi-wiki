@@ -63,9 +63,12 @@ Cargos y dignidades con autoridad, requisitos, símbolos y portadores.
 
 
 
+
+
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
+- [[title/cuarta-etapa|Cuarta Etapa]] — Nivel o procedencia de guerreros y mercenarios mencionado dos veces por Korvan. El texto no aclara si es un grado, una región o una organización.
 - [[title/heredero-raziel|Heredero Raziel]] — Título que Korvan concede a Iván el día 360: lleva su nombre, su legado y su historia, y hereda la causa de la Orden.
 
 <!-- fichas:end -->

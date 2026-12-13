@@ -95,6 +95,7 @@ Iván bajó la vista hacia el suelo gris, recordando el terror ahogado de cuando
 - [[character/korvan-raziel|Korvan Raziel]] — Personajes
 - [[law/ley-del-coste|Ley del Coste]] — Leyes
 - [[location/campamento-del-paramo|Campamento del Páramo]] — Lugares
+- [[location/desfiladero-del-paramo|Desfiladero del Páramo]] — Lugares
 - [[location/paramo-del-olvido|Páramo del Olvido]] — Lugares
 - [[narrative/ano-primero|Año Primero]] — Narrativas
 - [[object/cadenas-de-lux-y-umbra|Cadenas de Lux y Umbra]] — Objetos

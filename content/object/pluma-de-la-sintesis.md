@@ -43,7 +43,7 @@ En la visión de Iván, de la Pluma salen tres hilos:
 
 ## Los dos ecos
 
-Korvan dice que la Pluma tiene dos ecos: uno en el Páramo y otro que viene de lejos, de un mundo con tres lunas y árboles que tapan el cielo. La sintió latir dos veces: la noche en que Iván llegó a su fuego y unos meses después, cuando se encendió en mitad de la noche.
+Korvan dice que la Pluma tiene dos ecos: uno en el Páramo y otro que viene de lejos, de un [[location/mundo-de-las-tres-lunas|mundo con tres lunas y árboles que tapan el cielo]]. La sintió latir dos veces: la noche en que Iván llegó a su fuego y unos meses después, cuando se encendió en mitad de la noche.
 
 ## La profecía
 
@@ -80,6 +80,7 @@ En una de las páginas que el padre de Korvan no le dejó leer hasta que tuvo la
 - [[character/mujer-de-la-sala-blanca|Mujer De La Sala Blanca]]
 - [[institution/orden-raziel|Orden Raziel]]
 - [[narrative/la-tormenta-y-el-que-lleva-cadenas|La Tormenta Y El Que Lleva Cadenas]]
+- [[location/mundo-de-las-tres-lunas|Mundo De Las Tres Lunas]]
 
 ## Navegación
 

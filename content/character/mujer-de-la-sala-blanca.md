@@ -34,7 +34,7 @@ rivals: []
 
 ## Quién es
 
-La mujer de la sala blanca aparece en la visión que la [[object/pluma-de-la-sintesis|Pluma de la Síntesis]] proyecta durante el undécimo mes. En una sala fría, con bata de combate, sostiene un frasco de luz violeta y le dice a alguien que no está: «Sostén el latido».
+La mujer de la sala blanca aparece en la visión que la [[object/pluma-de-la-sintesis|Pluma de la Síntesis]] proyecta durante el undécimo mes. En una [[location/sala-blanca|sala fría y blanca]], con bata de combate, sostiene un frasco de luz violeta y le dice a alguien que no está: «Sostén el latido».
 
 El tercer hilo de la Pluma, el blanco, entra en esa sala. Korvan afirma que esa memoria no es de la Orden. El texto no revela quién es la mujer ni a quién le habla.
 
@@ -64,6 +64,7 @@ El tercer hilo de la Pluma, el blanco, entra en esa sala. Korvan afirma que esa 
 - [[object/pluma-de-la-sintesis|Pluma De La Sintesis]]
 - [[object/frasco-de-luz-violeta|Frasco De Luz Violeta]]
 - [[character/ivan-raziel|Ivan Raziel]]
+- [[location/sala-blanca|Sala Blanca]]
 
 ## Navegación
 

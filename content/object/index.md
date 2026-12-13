@@ -58,9 +58,12 @@ Cosas materiales: armas, reliquias, herramientas, artefactos y sus efectos.
 
 
 
+
+
 <!-- fichas:start -->
 ## Fichas de esta categoría
 
+- [[object/acero-de-namar-kor|Acero de Namar-Kor]] — Acero citado por Korvan como término de comparación: un corazón puro emerge templado como el acero de Namar-Kor. Su origen no se explica.
 - [[object/cadenas-de-lux-y-umbra|Cadenas de Lux y Umbra]] — Dos cadenas de energía primordial incrustadas en las muñecas de Iván: la dorada de Lux en la derecha y la negra de Umbra en la izquierda. No se pueden quitar.
 - [[object/cinturon-raziel|Cinturón Raziel]] — Cinturón de cuero reforzado con hebillas de bronce que perteneció al padre de Korvan. Korvan se lo entrega a Iván tras la adopción.
 - [[object/frasco-de-luz-violeta|Frasco de luz violeta]] — Frasco que sostiene la mujer de la sala blanca en la visión de la Pluma. Contiene una luz violeta; su función exacta está Por confirmar.

@@ -58,6 +58,8 @@ Rasgos que modifican a un personaje, criatura u objeto, física o socialmente.
 
 
 
+
+
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

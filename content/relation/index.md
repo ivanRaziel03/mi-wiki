@@ -61,6 +61,8 @@ Vínculos entre elementos, con intensidad, historia y fechas de inicio y fin.
 
 
 
+
+
 <!-- fichas:start -->
 ## Fichas de esta categoría
 

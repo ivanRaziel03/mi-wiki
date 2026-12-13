@@ -59,6 +59,8 @@ Alrededor del fuego se entrenan las formas del [[ability/estilo-equilibrado|Esti
 ## Véase también
 
 - [[location/paramo-del-olvido|Paramo Del Olvido]]
+- [[location/desfiladero-del-paramo|Desfiladero Del Paramo]]
+- [[location/fosa-del-claro|Fosa Del Claro]]
 - [[character/korvan-raziel|Korvan Raziel]]
 - [[character/ivan-raziel|Ivan Raziel]]
 - [[object/tercera-escudilla|Tercera Escudilla]]

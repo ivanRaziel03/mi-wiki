@@ -32,6 +32,7 @@ Al anochecer, Iván se dejó caer de espaldas sobre la arena y cerró los ojos.
 - [[character/ivan-raziel|Iván Raziel]] — Personajes
 - [[construct/doble-senda|Doble Senda]] — Constructos
 - [[law/ley-del-coste|Ley del Coste]] — Leyes
+- [[location/desfiladero-del-paramo|Desfiladero del Páramo]] — Lugares
 - [[location/paramo-del-olvido|Páramo del Olvido]] — Lugares
 - [[narrative/ano-primero|Año Primero]] — Narrativas
 - [[object/cadenas-de-lux-y-umbra|Cadenas de Lux y Umbra]] — Objetos

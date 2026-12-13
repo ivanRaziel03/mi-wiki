@@ -34,6 +34,8 @@ El paisaje es gris y duro. De día el sol calienta la piedra; de noche el frío 
 ## Lugares del Páramo
 
 - [[location/campamento-del-paramo|Campamento del Páramo]] — choza, fogata y piedra plana.
+- [[location/desfiladero-del-paramo|Desfiladero del Páramo]] — garganta de basalto que protege el claro.
+- [[location/fosa-del-claro|Fosa del claro]] — arena de entrenamiento a ciegas.
 - [[location/torre-de-observacion-raziel|Torre de observación Raziel]] — ruinas de un faro de la Orden.
 - [[location/templo-de-basalto-del-paramo|Templo de basalto del Páramo]] — templo semienterrado con un altar vacío.
 - [[location/hondonada-de-basalto-negro|Hondonada de basalto negro]] — fosa de la prueba final.
@@ -73,6 +75,8 @@ El paisaje es gris y duro. De día el sol calienta la piedra; de noche el frío 
 ## Véase también
 
 - [[location/campamento-del-paramo|Campamento Del Paramo]]
+- [[location/desfiladero-del-paramo|Desfiladero Del Paramo]]
+- [[location/fosa-del-claro|Fosa Del Claro]]
 - [[location/torre-de-observacion-raziel|Torre De Observacion Raziel]]
 - [[location/templo-de-basalto-del-paramo|Templo De Basalto Del Paramo]]
 - [[location/hondonada-de-basalto-negro|Hondonada De Basalto Negro]]

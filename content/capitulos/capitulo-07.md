@@ -198,9 +198,12 @@ Y juntos, hombro con hombro, padre e hijo se adentraron en las rutas de la Raíz
 - [[institution/orden-raziel|Orden Raziel]] — Instituciones
 - [[law/ley-del-coste|Ley del Coste]] — Leyes
 - [[location/campamento-del-paramo|Campamento del Páramo]] — Lugares
+- [[location/desfiladero-del-paramo|Desfiladero del Páramo]] — Lugares
+- [[location/fosa-del-claro|Fosa del claro]] — Lugares
 - [[location/hondonada-de-basalto-negro|Hondonada de basalto negro]] — Lugares
 - [[location/paramo-del-olvido|Páramo del Olvido]] — Lugares
 - [[narrative/ano-primero|Año Primero]] — Narrativas
+- [[object/acero-de-namar-kor|Acero de Namar-Kor]] — Objetos
 - [[object/cadenas-de-lux-y-umbra|Cadenas de Lux y Umbra]] — Objetos
 - [[object/cinturon-raziel|Cinturón Raziel]] — Objetos
 - [[object/pluma-de-la-sintesis|Pluma de la Síntesis]] — Objetos

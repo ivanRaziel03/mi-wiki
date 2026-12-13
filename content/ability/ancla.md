@@ -35,7 +35,7 @@ El Ancla es el principio que permite usar [[phenomenon/umbra|Umbra]] sin perder 
 
 ## Cómo se usa
 
-- **Piedra blanca:** el ancla canónica de Iván en la fosa del claro. La mira hasta que la piedra es lo único que no se mueve.
+- **Piedra blanca:** el ancla canónica de Iván en la [[location/fosa-del-claro|fosa del claro]]. La mira hasta que la piedra es lo único que no se mueve.
 - **El propio nombre:** cuando la piedra queda tapada, Iván dice «Iván. Me llamo Iván» y el mundo vuelve a su sitio.
 - **La voz del maestro:** Korvan le dice que su voz también puede servir.
 - **El suelo:** Korvan golpea el suelo con el bastón y le ordena fijarlo.
@@ -49,7 +49,7 @@ El Ancla es el principio que permite usar [[phenomenon/umbra|Umbra]] sin perder 
 ## En Año Primero
 
 - Korvan lo enseña en el décimo mes (cap. V).
-- Iván usa la piedra blanca en la fosa del claro (cap. V).
+- Iván usa la piedra blanca en la [[location/fosa-del-claro|fosa del claro]] (cap. V).
 - En la prueba de la bestia, la piedra queda tapada y usa su nombre (cap. VII).
 
 ## Relaciones

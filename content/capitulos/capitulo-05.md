@@ -328,6 +328,8 @@ Iván se levantó. Se retiró la venda, respirando con calma:
 - [[law/ley-del-coste|Ley del Coste]] — Leyes
 - [[location/campamento-del-paramo|Campamento del Páramo]] — Lugares
 - [[location/coliseo-clandestino-de-kester-vireo|Coliseo clandestino de Kester-Vireo]] — Lugares
+- [[location/desfiladero-del-paramo|Desfiladero del Páramo]] — Lugares
+- [[location/fosa-del-claro|Fosa del claro]] — Lugares
 - [[location/kester-vireo|Kester-Vireo]] — Lugares
 - [[location/paramo-del-olvido|Páramo del Olvido]] — Lugares
 - [[location/torre-de-observacion-raziel|Torre de observación Raziel]] — Lugares
@@ -338,6 +340,7 @@ Iván se levantó. Se retiró la venda, respirando con calma:
 - [[phenomenon/raiz-cosmica|Raíz Cósmica]] — Fenómenos
 - [[phenomenon/umbra|Umbra]] — Fenómenos
 - [[relation/korvan-e-ivan-padre-e-hijo|Korvan e Iván: padre e hijo]] — Relaciones
+- [[title/cuarta-etapa|Cuarta Etapa]] — Títulos
 - [[trait/amnesia-de-ivan|Amnesia de Iván]] — Rasgos
 - [[trait/dualidad-lux-umbra|Dualidad Lux-Umbra]] — Rasgos
 

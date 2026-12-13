@@ -44,7 +44,7 @@ A diferencia de un ser común, Iván no recorrió la [[construct/doble-senda|Dob
 - [[character/korvan-raziel|Korvan]] lo encuentra junto al fuego y le enseña a no pelear contra el dolor (cap. II).
 - Caza un [[species/ciervo-de-las-cenizas|ciervo de las cenizas]] usando Lux y Umbra a la vez; descubre que puede controlar el coste con la respiración (cap. III).
 - Entrena el [[ability/estilo-equilibrado|Estilo Equilibrado]] durante trescientos días (cap. IV-V).
-- Viaja a [[location/kester-vireo|Kester-Vireo]] y gana tres combates en el [[location/coliseo-clandestino-de-kester-vireo|Coliseo clandestino]] sin usar las cadenas (cap. V).
+- Viaja a [[location/kester-vireo|Kester-Vireo]] y gana tres combates en el [[location/coliseo-clandestino-de-kester-vireo|Coliseo clandestino]] bajo el seudónimo de «El Forastero», sin usar las cadenas (cap. V).
 - Aprende el [[ability/puno-primordial|Puño Primordial]], la [[ability/palma-del-vacio|Palma del Vacío]] y los [[ability/ojos-de-la-claridad|Ojos de la Claridad]] y del [[ability/ojos-del-caos|Caos]] (cap. IV-V).
 - Supera la [[event/prueba-de-la-bestia-de-basalto|prueba de la bestia de basalto]] el día 360 (cap. VII).
 - Es adoptado por Korvan y recibe el nombre [[title/heredero-raziel|Heredero Raziel]] (cap. VII).

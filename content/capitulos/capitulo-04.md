@@ -194,6 +194,7 @@ Korvan giró la cabeza hacia su alumno y asintió:
 - [[object/vara-de-korvan|Vara de Korvan]] — Objetos
 - [[relation/ivan-y-la-muchacha-del-valle|Iván y la muchacha del valle]] — Relaciones
 - [[relation/korvan-e-ivan-padre-e-hijo|Korvan e Iván: padre e hijo]] — Relaciones
+- [[title/cuarta-etapa|Cuarta Etapa]] — Títulos
 - [[trait/dogma-de-los-lazos-como-debilidad|Dogma de los lazos como debilidad]] — Rasgos
 
 <!-- entidades:end -->

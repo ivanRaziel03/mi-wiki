@@ -156,7 +156,9 @@ Iván contempló los símbolos tallados en el pergamino, sintiendo cómo cada en
 - [[institution/orden-raziel|Orden Raziel]] — Instituciones
 - [[language/caligrafia-runica-raziel|Caligrafía rúnica Raziel]] — Lenguas
 - [[location/campamento-del-paramo|Campamento del Páramo]] — Lugares
+- [[location/mundo-de-las-tres-lunas|Mundo de las tres lunas]] — Lugares
 - [[location/paramo-del-olvido|Páramo del Olvido]] — Lugares
+- [[location/sala-blanca|Sala blanca]] — Lugares
 - [[location/templo-de-basalto-del-paramo|Templo de basalto del Páramo]] — Lugares
 - [[location/valle-de-ceniza|Valle de ceniza]] — Lugares
 - [[narrative/ano-primero|Año Primero]] — Narrativas
