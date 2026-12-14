@@ -98,6 +98,14 @@ La obra se divide en diez secciones mayores, sin numeración de capítulos en el
 
 > «Soy yo.» — Korvan a Iván durante la ruptura, sec. 09
 
+## Grafo de entidades
+
+Mapa interactivo de El Arco de Korvan: cada círculo es una ficha (color por categoría) y cada cuadrado, un capítulo. Las líneas finas indican aparición; las gruesas, relaciones explícitas. Toca un nodo para ver sus datos y usa los botones para resaltar una categoría.
+
+<iframe src="../static/grafos/grafo-el-arco-de-korvan.html" title="Grafo de entidades de El Arco de Korvan" loading="lazy" style="width:100%; height:600px; border:1px solid rgba(128,128,128,.35); border-radius:8px; background:#fbfbfd"></iframe>
+
+<a href="../static/grafos/grafo-el-arco-de-korvan.html">Abrir el grafo en pantalla completa</a>
+
 ## Navegación
 
 [[narrative/index|← Volver a Narrativas]] · [[capitulos/arco-de-korvan/index|Índice de la obra]] · [[capitulos/index|Capítulos]] · [[index|Índice general]]

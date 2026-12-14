@@ -97,6 +97,14 @@ Los capítulos 39 y 40 preparan la [[event/emboscada-del-desierto-de-sombras|emb
 
 > «Me estoy preparando.» — Errant, cap. 41
 
+## Grafo de entidades
+
+Mapa interactivo de Korvan y Errant: cada círculo es una ficha (color por categoría) y cada cuadrado, un capítulo. Las líneas finas indican aparición; las gruesas, relaciones explícitas. Toca un nodo para ver sus datos y usa los botones para resaltar una categoría.
+
+<iframe src="../static/grafos/grafo-korvan-y-errant.html" title="Grafo de entidades de Korvan y Errant" loading="lazy" style="width:100%; height:600px; border:1px solid rgba(128,128,128,.35); border-radius:8px; background:#fbfbfd"></iframe>
+
+<a href="../static/grafos/grafo-korvan-y-errant.html">Abrir el grafo en pantalla completa</a>
+
 ## Navegación
 
 [[narrative/index|← Volver a Narrativas]] · [[capitulos/korvan-y-errant/index|Índice del fragmento]] · [[capitulos/index|Capítulos]] · [[index|Índice general]]

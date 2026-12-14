@@ -87,6 +87,14 @@ El aprendizaje de Iván no es solo marcial. Es el paso del instinto al gobierno 
 - [[institution/modeladores|Modeladores]]
 - [[narrative/la-tormenta-y-el-que-lleva-cadenas|La Tormenta Y El Que Lleva Cadenas]]
 
+## Grafo de entidades
+
+Mapa interactivo de Año Primero: cada círculo es una ficha (color por categoría) y cada cuadrado, un capítulo. Las líneas finas indican aparición; las gruesas, relaciones explícitas. Toca un nodo para ver sus datos y usa los botones para resaltar una categoría.
+
+<iframe src="../static/grafos/grafo-ano-primero.html" title="Grafo de entidades de Año Primero" loading="lazy" style="width:100%; height:600px; border:1px solid rgba(128,128,128,.35); border-radius:8px; background:#fbfbfd"></iframe>
+
+<a href="../static/grafos/grafo-ano-primero.html">Abrir el grafo en pantalla completa</a>
+
 ## Navegación
 
 [[narrative/index|← Volver a Narrativas]] · [[index|Índice general]]
